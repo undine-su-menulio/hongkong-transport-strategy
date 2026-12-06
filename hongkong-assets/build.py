@@ -62,6 +62,7 @@ sections.append(('geography', 'Карты и панорама', (ASSETS / 'geogr
 sections.append(('historical-maps', 'Исторические карты', (ASSETS / 'history-content.html').read_text(encoding='utf-8')))
 network = (ASSETS / 'network-content.html').read_text(encoding='utf-8')
 network = network.replace('<!-- mobility-photos -->', (ASSETS / 'mobility-photos.html').read_text(encoding='utf-8'))
+network = network.replace('<!-- river-photos -->', (ASSETS / 'river-photos.html').read_text(encoding='utf-8'))
 sections.append(('transport-maps', 'Транспортные карты', network))
 sections.append(('shared-mobility', 'Прокат и шеринг', (ASSETS / 'shared-mobility.html').read_text(encoding='utf-8')))
 
