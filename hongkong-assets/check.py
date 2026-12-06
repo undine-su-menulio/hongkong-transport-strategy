@@ -3,6 +3,7 @@ from collections import Counter, defaultdict
 from hashlib import sha256
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urlsplit
 import re
 from typography import SHORT, LETTERS
 
@@ -25,7 +26,7 @@ class Audit(HTMLParser):
         if tag == 'a':
             self.photo_link = 'photo-open' in attrs.get('class', '').split()
         if tag == 'img' and attrs.get('src'):
-            self.images.append(attrs['src'])
+            self.images.append(urlsplit(attrs['src']).path)
             if not self.photo_link:
                 self.unwrapped.append(attrs['src'])
         if re.fullmatch(r'h[1-6]', tag):

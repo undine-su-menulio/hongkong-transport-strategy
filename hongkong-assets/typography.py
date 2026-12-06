@@ -32,6 +32,8 @@ class Typography(HTMLParser):
 
     def handle_data(self, text):
         if not self.skip:
+            text = re.sub(r' +(?=—)', '\u00a0', text)
+            text = re.sub(r'(?<=\d) +(?=\d{3}(?:\D|$))', '\u00a0', text)
             if self.heading:
                 text = re.sub(rf'\b({SHORT}) +', lambda m: m[1] + '\u00a0', text, flags=re.I)
             text = re.sub(rf'(?<![\w])([0-9]+(?:[.,][0-9]+)?(?:[%‰])?) +(?=[{LETTERS}])',

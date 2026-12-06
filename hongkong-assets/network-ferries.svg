@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000">
+<title>Местные паромы Гонконга: связи между остановками по данным Transport Department</title>
+<rect width="1400" height="1000" fill="#f6faf9"/>
+<defs><clipPath id="map-area"><rect x="65" y="115" width="1275" height="715"/></clipPath></defs>
+<rect x="65" y="115" width="1275" height="715" fill="#dceff6"/>
+<g font-family="Arial, sans-serif" fill="#123f43">
+<text x="55" y="48" font-size="30" font-weight="bold">Гонконг: местные водные сообщения</text>
+<text x="55" y="83" font-size="18">Авторская географическая схема по точкам остановок TD · данные загружены 06.12.2026</text>
+<g clip-path="url(#map-area)" fill="#dce7ce" stroke="#85987c" stroke-width="1">
+<path fill-rule="evenodd" d="M1339.4,147.5 L1339.4,186.6 L1324.1,174.0 L1311.5,161.3 L1294.2,159.7 L1291.0,159.4 L1281.3,163.9 L1274.3,151.3 L1275.4,148.4 L1275.8,147.5 L937.4,147.5 L907.6,161.3 L885.3,176.6 L868.7,182.6 L878.2,182.0 L863.6,195.3 L853.7,203.4 L839.3,213.5 L829.7,213.5 L828.5,229.1 L845.4,225.8 L846.8,220.2 L869.8,215.7 L877.4,209.9 L892.6,190.7 L900.2,189.6 L906.3,194.1 L917.2,189.6 L923.2,194.1 L914.6,206.3 L926.2,204.3 L938.8,212.4 L937.9,222.2 L947.5,226.4 L963.1,220.2 L966.6,225.8 L966.6,234.9 L962.5,246.6 L977.1,247.3 L985.1,256.0 L1003.3,262.0 L1058.3,250.8 L1070.4,246.2 L1075.1,254.2 L1038.2,274.6 L1016.8,288.1 L993.7,295.0 L967.9,302.8 L944.9,314.2 L935.8,324.3 L915.6,333.4 L900.2,333.4 L871.4,307.3 L843.8,310.8 L833.3,306.2 L828.5,313.1 L831.7,325.4 L840.8,328.8 L843.8,339.0 L829.7,336.7 L828.5,330.1 L814.6,324.3 L791.8,326.5 L784.1,333.4 L746.5,338.8 L764.2,345.8 L785.7,356.1 L810.6,367.7 L833.3,378.6 L829.7,390.0 L839.3,395.6 L828.5,410.4 L840.8,408.0 L856.1,386.7 L877.3,372.6 L885.1,357.2 L896.1,357.0 L911.1,363.9 L941.9,363.9 L946.2,371.5 L941.9,385.4 L952.4,394.5 L960.1,379.8 L984.6,370.8 L960.1,344.7 L984.6,331.2 L1009.3,326.5 L1007.8,314.2 L1052.7,292.4 L1055.3,299.5 L1066.5,301.0 L1055.3,315.3 L1076.2,319.0 L1080.8,341.3 L1070.4,350.5 L1079.5,362.7 L1090.1,353.8 L1099.5,375.3 L1108.7,374.1 L1107.3,349.1 L1123.6,319.8 L1139.2,328.8 L1138.2,341.4 L1143.8,350.5 L1174.3,351.6 L1201.7,356.1 L1197.1,367.3 L1204.7,390.0 L1181.3,382.5 L1166.5,380.9 L1143.8,411.4 L1153.2,407.7 L1172.7,426.8 L1182.1,457.9 L1175.9,458.9 L1174.3,451.7 L1155.9,451.1 L1162.0,463.5 L1154.3,476.0 L1143.8,482.7 L1125.5,487.1 L1119.1,506.5 L1108.7,496.3 L1108.7,478.2 L1088.5,487.1 L1082.7,477.1 L1070.4,466.8 L1073.5,444.3 L1046.2,436.4 L1042.7,423.9 L1025.9,432.0 L1006.3,435.2 L978.7,421.6 L963.1,421.6 L944.9,439.8 L954.0,461.2 L966.6,473.7 L960.1,483.8 L941.9,472.6 L940.3,457.9 L924.7,463.5 L919.1,472.4 L939.2,486.3 L952.4,523.5 L961.5,525.7 L989.1,529.5 L990.7,546.0 L998.3,546.0 L1013.8,543.8 L1029.0,557.4 L1017.3,566.9 L1001.7,574.3 L987.7,571.0 L984.6,572.1 L986.1,580.1 L985.7,591.3 L1006.3,586.8 L1012.4,598.2 L1012.4,608.4 L999.8,614.0 L984.6,604.8 L963.7,596.3 L966.6,583.4 L954.0,559.6 L937.3,550.7 L938.8,539.3 L940.3,530.3 L919.1,521.1 L911.1,546.0 L914.1,559.6 L886.5,580.1 L865.3,565.3 L833.3,538.2 L839.3,551.8 L834.7,551.8 L801.4,527.0 L783.8,540.8 L793.4,550.7 L793.4,555.1 L778.2,550.7 L774.2,561.6 L764.2,566.4 L755.1,569.9 L746.0,561.9 L747.9,545.5 L743.0,538.2 L741.4,531.4 L730.9,531.4 L730.9,521.2 L716.5,512.1 L689.1,501.3 L661.9,492.3 L660.4,499.6 L640.4,477.1 L635.8,457.9 L623.7,452.2 L609.3,462.1 L573.3,457.9 L571.7,462.4 L556.2,462.4 L550.0,468.0 L531.8,464.6 L516.6,468.0 L496.4,473.7 L458.4,480.5 L447.6,476.0 L447.6,468.0 L415.5,468.0 L402.3,460.6 L384.2,456.7 L372.6,438.6 L365.1,437.5 L360.6,427.2 L348.4,436.5 L368.5,449.0 L329.9,452.2 L310.1,463.5 L282.3,453.3 L273.1,453.3 L250.4,443.1 L258.1,426.1 L242.9,410.4 L216.3,395.8 L240.7,381.5 L282.3,379.8 L302.6,369.7 L328.3,336.7 L374.2,323.2 L415.5,280.1 L427.8,280.1 L443.1,283.6 L441.2,292.4 L440.1,302.8 L447.6,299.5 L470.7,295.0 L476.8,295.0 L479.8,289.2 L478.2,281.4 L478.2,270.0 L501.0,262.0 L531.8,256.4 L539.3,250.8 L547.1,240.5 L562.3,237.1 L571.7,234.9 L585.4,230.2 L579.6,220.9 L573.3,223.5 L574.4,229.1 L550.0,231.7 L532.7,238.9 L526.5,253.4 L500.5,253.7 L494.1,248.2 L492.9,247.0 L488.4,243.5 L487.8,243.0 L487.6,242.9 L454.6,230.8 L416.8,219.1 L393.7,217.3 L387.6,214.6 L360.6,214.6 L347.2,208.2 L340.4,222.2 L324.0,228.9 L318.0,247.3 L317.9,263.0 L315.8,277.4 L292.4,279.6 L271.3,282.3 L252.2,279.9 L248.5,281.5 L242.4,284.1 L241.2,295.9 L203.3,332.1 L185.9,302.2 L172.0,295.1 L159.2,271.0 L155.9,246.8 L186.6,243.0 L210.2,232.8 L182.8,210.3 L112.0,173.7 L92.5,159.2 L80.6,147.5Z"/>
+<path fill-rule="evenodd" d="M117.2,702.7 L103.0,691.4 L100.5,672.5 L99.4,657.0 L103.0,648.9 L122.7,648.9 L122.7,634.5 L137.5,631.8 L137.5,622.7 L125.4,616.2 L126.3,615.7 L143.6,606.5 L157.4,598.5 L158.7,595.9 L176.7,593.7 L190.8,583.4 L207.5,564.1 L244.4,564.1 L264.3,565.3 L277.9,575.5 L298.0,569.9 L343.6,551.8 L372.6,556.3 L386.3,540.4 L403.4,538.2 L417.3,521.2 L452.2,502.0 L458.4,512.1 L504.0,487.1 L514.9,492.3 L525.7,500.8 L519.7,512.1 L516.6,524.6 L508.7,519.9 L493.3,517.9 L479.8,517.9 L476.3,540.5 L443.1,537.0 L443.1,556.3 L461.6,550.7 L452.7,569.4 L455.2,604.8 L426.4,604.8 L409.1,600.2 L432.4,623.0 L403.4,638.8 L447.6,659.2 L418.5,675.1 L382.8,686.6 L380.3,676.3 L380.3,644.5 L357.6,644.5 L338.9,644.5 L311.7,644.5 L277.9,663.7 L264.3,663.7 L258.1,670.6 L277.9,674.0 L277.9,682.9 L259.7,691.2 L234.5,692.7 L210.5,676.3 L207.5,666.0 L190.8,669.5 L170.7,679.5 L142.1,696.5 L117.2,702.7Z"/>
+<path fill-rule="evenodd" d="M687.5,729.3 L635.5,731.7 L641.8,719.2 L641.8,675.1 L622.5,675.3 L626.7,666.0 L627.3,646.6 L640.3,650.2 L648.4,666.8 L664.7,679.0 L678.5,675.1 L678.5,684.1 L664.7,690.9 L689.1,689.7 L711.6,689.7 L721.3,693.3 L698.6,704.1 L690.8,711.4 L703.1,729.4 L687.5,729.3Z"/>
+<path fill-rule="evenodd" d="M840.8,574.3 L852.9,583.4 L865.3,581.2 L880.5,585.7 L895.8,604.8 L911.1,612.9 L911.1,627.6 L899.0,637.8 L906.3,651.3 L915.6,663.7 L906.3,666.0 L920.2,693.3 L895.8,696.6 L889.6,690.9 L874.4,681.8 L874.2,666.6 L868.0,649.8 L854.6,642.2 L843.1,648.7 L854.6,651.3 L854.6,662.6 L846.8,663.7 L833.3,675.1 L846.8,689.8 L840.8,700.0 L848.4,710.3 L825.3,713.6 L822.1,690.9 L828.5,687.6 L823.0,680.5 L802.5,687.6 L793.4,684.1 L802.5,676.3 L788.8,670.6 L797.8,661.5 L793.4,653.6 L776.3,651.3 L778.5,639.0 L753.7,650.2 L746.0,658.1 L741.4,658.1 L736.9,650.2 L733.7,639.9 L716.5,633.2 L684.8,632.2 L671.2,627.6 L663.2,616.2 L660.4,609.5 L651.1,598.2 L638.8,594.8 L640.4,585.7 L644.9,583.4 L654.3,580.1 L671.2,574.3 L690.8,569.9 L712.0,574.3 L726.1,580.1 L743.0,583.4 L768.8,583.4 L787.0,572.1 L803.9,565.3 L822.7,570.6 L840.8,574.3Z"/>
+<path fill-rule="evenodd" d="M228.7,758.8 L216.6,758.8 L221.4,752.1 L242.9,747.6 L242.9,758.8 L228.7,758.8Z"/>
+<path fill-rule="evenodd" d="M935.8,753.1 L920.2,764.4 L909.5,753.1 L920.2,739.6 L940.3,729.4 L946.3,739.6 L946.3,749.9 L935.8,753.1Z"/>
+<path fill-rule="evenodd" d="M242.9,729.4 L242.9,732.8 L228.7,729.4 L228.7,718.1 L242.9,729.4Z"/>
+<path fill-rule="evenodd" d="M906.3,731.6 L894.2,733.9 L894.2,721.4 L894.2,720.3 L905.0,720.3 L915.6,718.1 L920.2,724.8 L911.1,731.6 L906.3,731.6Z"/>
+<path fill-rule="evenodd" d="M400.0,710.3 L396.8,718.1 L387.8,715.8 L374.2,708.0 L386.3,700.0 L394.0,700.0 L400.0,710.3Z"/>
+<path fill-rule="evenodd" d="M461.6,688.7 L470.7,690.9 L485.9,690.9 L479.8,704.5 L470.7,700.0 L449.2,710.3 L447.6,701.1 L461.6,694.4 L461.6,688.7Z"/>
+<path fill-rule="evenodd" d="M724.6,652.5 L716.5,653.6 L701.3,645.6 L696.9,638.8 L696.9,637.8 L724.6,642.2 L724.6,652.5Z"/>
+<path fill-rule="evenodd" d="M998.3,619.6 L998.3,628.7 L1003.3,636.6 L996.7,644.5 L983.2,651.3 L977.1,643.4 L969.6,642.2 L972.7,626.4 L972.7,627.6 L998.3,619.6Z"/>
+<path fill-rule="evenodd" d="M502.4,638.8 L493.3,638.8 L479.8,626.4 L458.4,618.5 L464.6,617.3 L501.0,617.3 L502.4,638.8Z"/>
+<path fill-rule="evenodd" d="M512.0,616.2 L502.4,616.2 L507.1,608.4 L516.6,608.4 L519.7,609.5 L512.0,616.2Z"/>
+<path fill-rule="evenodd" d="M1104.1,604.8 L1097.7,612.9 L1093.2,607.1 L1097.7,598.2 L1104.1,604.8Z"/>
+<path fill-rule="evenodd" d="M952.4,588.0 L937.3,597.1 L938.8,583.4 L952.4,588.0Z"/>
+<path fill-rule="evenodd" d="M562.3,582.3 L554.8,582.3 L554.8,574.3 L559.2,574.3 L564.0,576.6 L562.3,582.3Z"/>
+<path fill-rule="evenodd" d="M498.0,566.4 L493.3,574.3 L502.4,574.3 L502.4,580.1 L485.9,583.4 L485.9,569.9 L487.3,569.9 L498.0,566.4Z"/>
+<path fill-rule="evenodd" d="M1143.8,546.0 L1140.8,546.0 L1131.5,534.8 L1136.2,526.8 L1143.8,537.0 L1143.8,546.0Z"/>
+<path fill-rule="evenodd" d="M681.6,524.6 L695.3,530.3 L703.1,529.1 L706.0,533.7 L695.3,538.2 L686.2,533.7 L672.6,531.4 L671.2,530.3 L681.6,524.6Z"/>
+<path fill-rule="evenodd" d="M305.6,521.2 L299.5,534.8 L293.0,539.3 L288.4,552.9 L283.9,564.1 L280.9,564.1 L280.9,551.8 L268.6,537.0 L268.6,534.8 L268.6,533.7 L280.9,530.3 L286.9,521.2 L293.0,526.8 L305.6,521.2Z"/>
+<path fill-rule="evenodd" d="M1108.7,534.8 L1097.7,539.3 L1110.2,521.2 L1116.1,521.2 L1108.7,534.8Z"/>
+<path fill-rule="evenodd" d="M1067.4,515.6 L1044.4,519.0 L1038.2,500.8 L1052.3,496.3 L1062.8,499.6 L1067.4,515.6Z"/>
+<path fill-rule="evenodd" d="M539.3,496.3 L528.8,496.3 L525.7,484.9 L531.8,478.2 L547.1,482.7 L541.0,487.1 L539.3,496.3Z"/>
+<path fill-rule="evenodd" d="M623.7,515.6 L592.7,521.2 L588.4,496.3 L573.3,481.5 L573.3,472.6 L585.4,468.0 L602.0,472.6 L619.2,476.0 L625.3,484.9 L631.3,495.2 L623.7,515.6Z"/>
+<path fill-rule="evenodd" d="M998.3,463.5 L998.3,482.7 L986.1,476.0 L984.6,458.9 L984.6,453.3 L992.1,450.0 L998.3,463.5Z"/>
+<path fill-rule="evenodd" d="M1062.8,491.8 L1021.5,491.8 L1016.8,487.1 L1015.4,468.0 L1012.4,458.9 L1027.5,443.1 L1038.2,443.1 L1044.4,468.0 L1062.8,480.5 L1062.8,491.8Z"/>
+<path fill-rule="evenodd" d="M190.8,438.6 L182.8,452.2 L175.3,431.8 L190.8,438.6Z"/>
+<path fill-rule="evenodd" d="M1134.4,300.6 L1122.1,313.1 L1110.2,291.5 L1120.5,282.5 L1129.9,283.6 L1134.4,300.6Z"/>
+<path fill-rule="evenodd" d="M1039.7,237.1 L1030.6,244.9 L1006.3,254.2 L993.7,244.9 L1003.3,240.5 L1012.4,242.8 L1022.9,225.8 L1039.7,237.1Z"/>
+<path fill-rule="evenodd" d="M1252.4,188.5 L1256.9,193.0 L1267.6,199.9 L1246.4,199.9 L1252.4,188.5Z"/>
+<path fill-rule="evenodd" d="M984.6,181.7 L1001.7,190.7 L1022.9,185.1 L1038.2,188.5 L1013.8,194.1 L1003.3,194.1 L996.7,194.1 L1007.8,212.4 L984.6,204.3 L978.7,195.3 L984.6,181.7Z"/>
+</g>
+<path d="M222.2 115V830" stroke="#d5e5e3"/><text x="222.2" y="855" font-size="14">113.9° E</text>
+<path d="M418.2 115V830" stroke="#d5e5e3"/><text x="418.2" y="855" font-size="14">114.0° E</text>
+<path d="M614.2 115V830" stroke="#d5e5e3"/><text x="614.2" y="855" font-size="14">114.1° E</text>
+<path d="M810.2 115V830" stroke="#d5e5e3"/><text x="810.2" y="855" font-size="14">114.2° E</text>
+<path d="M1006.2 115V830" stroke="#d5e5e3"/><text x="1006.2" y="855" font-size="14">114.3° E</text>
+<path d="M1202.2 115V830" stroke="#d5e5e3"/><text x="1202.2" y="855" font-size="14">114.4° E</text>
+<path d="M65 698.5H1340" stroke="#d5e5e3"/><text x="8" y="698.5" font-size="13">22.2° N</text>
+<path d="M65 553.5H1340" stroke="#d5e5e3"/><text x="8" y="553.5" font-size="13">22.3° N</text>
+<path d="M65 408.5H1340" stroke="#d5e5e3"/><text x="8" y="408.5" font-size="13">22.4° N</text>
+<path d="M65 263.5H1340" stroke="#d5e5e3"/><text x="8" y="263.5" font-size="13">22.5° N</text>
+<path d="M914.2,751.7 L830.1,673.3" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Po Toi Island - Aberdeen/Stanley</title></path>
+<path d="M830.1,673.3 L720.5,630.3" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Po Toi Island - Aberdeen/Stanley</title></path>
+<path d="M720.5,630.3 L703.5,685.1" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Aberdeen - Sok Kwu Wan</title></path>
+<path d="M703.5,685.1 L674.8,690.3" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Aberdeen - Sok Kwu Wan</title></path>
+<path d="M720.5,630.3 L633.6,645.4" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Aberdeen - Yung Shue Wan</title></path>
+<path d="M633.6,645.4 L631.6,660.3" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Aberdeen - Yung Shue Wan</title></path>
+<path d="M730.6,571.4 L474.0,686.0" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Central - Cheung Chau</title></path>
+<path d="M732.3,572.0 L422.4,604.2" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Central - Mui Wo</title></path>
+<path d="M732.3,572.0 L491.0,575.9" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Central - Peng Chau</title></path>
+<path d="M728.8,571.0 L675.2,689.3" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Central - Sok Kwu Wan</title></path>
+<path d="M728.8,571.0 L631.6,660.3" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Central - Yung Shue Wan</title></path>
+<path d="M726.9,570.8 L453.0,558.0" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Central - Discovery Bay</title></path>
+<path d="M491.0,575.9 L472.6,614.5" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Central - Peng Chau - Hei Ling Chau</title></path>
+<path d="M491.0,575.9 L422.4,604.2" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Peng Chau - Mui Wo - Chi Ma Wan - Cheung Chau</title></path>
+<path d="M422.4,604.2 L418.7,641.0" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Peng Chau - Mui Wo - Chi Ma Wan - Cheung Chau</title></path>
+<path d="M418.7,641.0 L474.0,686.0" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Peng Chau - Mui Wo - Chi Ma Wan - Cheung Chau</title></path>
+<path d="M838.5,383.6 L1267.8,198.1" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Ma Liu Shui - Tung Ping Chau</title></path>
+<path d="M544.2,476.8 L725.0,570.5" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Ma Wan - Central</title></path>
+<path d="M544.2,476.8 L635.2,456.7" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Ma Wan - Tsuen Wan</title></path>
+<path d="M809.9,562.5 L791.1,551.9" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>North Point - Hung Hom</title></path>
+<path d="M809.9,562.5 L799.0,527.6" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>North Point - Kowloon City</title></path>
+<path d="M811.9,561.9 L852.2,544.5" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>North Point - Kwun Tong - Kai Tak</title></path>
+<path d="M852.2,544.5 L835.7,539.3" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>North Point - Kwun Tong - Kai Tak</title></path>
+<path d="M857.5,573.2 L852.2,544.5" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Sai Wan Ho - Kwun Tong</title></path>
+<path d="M857.5,573.2 L881.7,566.9" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Sai Wan Ho - Sam Ka Tsuen</title></path>
+<path d="M351.7,449.0 L301.4,562.0" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Tuen Mun - Tung Chung - Sha Lo Wan - Tai O</title></path>
+<path d="M301.4,562.0 L230.1,562.5" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Tuen Mun - Tung Chung - Sha Lo Wan - Tai O</title></path>
+<path d="M230.1,562.5 L145.1,622.5" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Tuen Mun - Tung Chung - Sha Lo Wan - Tai O</title></path>
+<path d="M838.5,383.6 L969.7,349.4" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Ma Liu Shui - Tap Mun</title></path>
+<path d="M969.7,349.4 L1006.0,325.9" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Ma Liu Shui - Tap Mun</title></path>
+<path d="M1006.0,325.9 L1121.1,306.4" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Ma Liu Shui - Tap Mun</title></path>
+<path d="M1121.1,306.4 L1124.8,323.7" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Tap Mun - Wong Shek Pier</title></path>
+<path d="M1124.8,323.7 L1079.1,356.8" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Tap Mun - Wong Shek Pier</title></path>
+<path d="M748.7,562.5 L734.0,572.4" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Tsim Sha Tsui - Central</title></path>
+<path d="M748.7,562.5 L763.7,578.1" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Tsim Sha Tsui - Wan Chai</title></path>
+<path d="M492.1,576.5 L463.4,579.6" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Peng Chau - Trappist Monastery - Discovery Bay</title></path>
+<path d="M463.4,579.6 L460.9,563.6" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Peng Chau - Trappist Monastery - Discovery Bay</title></path>
+<path d="M881.7,566.9 L984.1,619.1" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Sam Ka Tsuen - Tung Lung Island</title></path>
+<path d="M864.1,203.6 L986.7,190.8" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Sha Tau Kok - Lai Chi Wo/Kat O/Ap Chau</title></path>
+<path d="M460.9,563.6 L422.2,605.1" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Discovery Bay - Mui Wo</title></path>
+<path d="M723.0,630.8 L720.5,633.6" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Aberdeen - Ap Lei Chau</title></path>
+<path d="M717.3,629.8 L720.5,633.6" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Aberdeen - Ap Lei Chau</title></path>
+<path d="M859.6,575.8 L984.1,619.1" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Sai Wan Ho - Tung Lung Island</title></path>
+<path d="M984.1,619.1 L992.9,613.7" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Sai Wan Ho - Tung Lung Island</title></path>
+<path d="M839.0,387.1 L933.9,220.5" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Ma Liu Shui – Lai Chi Wo</title></path>
+<path d="M720.5,630.3 L914.2,751.7" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Aberdeen - Po Toi Island</title></path>
+<path d="M735.8,572.9 L789.3,553.0" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Central - Hung Hom</title></path>
+<path d="M958.3,435.5 L1125.3,505.1" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Sai Kung - Fo Tau Fan Chau</title></path>
+<path d="M839.0,387.1 L986.7,190.8" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Ma Liu Shui – Kat O</title></path>
+<path d="M986.7,190.8 L947.0,190.4" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Ma Liu Shui – Kat O</title></path>
+<path d="M422.4,604.2 L474.0,686.0" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Peng Chau - Mui Wo - Cheung Chau</title></path>
+<path d="M492.1,576.5 L460.9,563.6" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Peng Chau - Discovery Bay</title></path>
+<path d="M1124.8,323.7 L1111.2,372.4" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Ma Liu Shui - Tap Mun</title></path>
+<path d="M1111.2,372.4 L1079.1,356.8" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Ma Liu Shui - Tap Mun</title></path>
+<path d="M492.1,576.5 L422.2,605.1" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Discovery Bay - Peng Chau - Mui Wo</title></path>
+<path d="M1110.0,480.3 L958.3,435.5" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Sai Kung - Kau Sai Village/High Island</title></path>
+<path d="M453.0,558.0 L451.3,544.3" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Central - Discovery Bay</title></path>
+<path d="M864.1,203.6 L933.9,220.5" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Sha Tau Kok - Lai Chi Wo/Kat O/Ap Chau</title></path>
+<path d="M933.9,220.5 L986.7,190.8" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Sha Tau Kok - Lai Chi Wo/Kat O/Ap Chau</title></path>
+<path d="M929.9,551.7 L859.6,575.8" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Tseung Kwan O (South) – Sai Wan Ho</title></path>
+<path d="M958.3,435.5 L1046.6,492.0" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Sai Kung - Kau Sai Village/High Island</title></path>
+<path d="M1046.6,492.0 L1110.0,480.3" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Sai Kung - Kau Sai Village/High Island</title></path>
+<path d="M852.0,392.4 L933.9,220.5" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Tai Shui Hang - Lai Chi Wo/Kat O/Ap Chau</title></path>
+<path d="M864.1,203.6 L947.0,190.4" stroke="#167b8c" stroke-width="2.2" stroke-opacity=".65"><title>Sha Tau Kok - Ap Chau/Kat O/Lai Chi Wo</title></path>
+<circle cx="929.9" cy="551.7" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="725.0" cy="570.5" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="703.5" cy="685.1" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="460.9" cy="563.6" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="914.2" cy="751.7" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="857.5" cy="573.2" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="1125.3" cy="505.1" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="635.2" cy="456.7" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="674.8" cy="690.3" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="351.7" cy="449.0" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="984.1" cy="619.1" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="474.0" cy="686.0" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="732.3" cy="572.0" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="717.3" cy="629.8" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="418.7" cy="641.0" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="720.5" cy="633.6" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="852.0" cy="392.4" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="830.1" cy="673.3" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="726.9" cy="570.8" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="723.0" cy="630.8" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="1046.6" cy="492.0" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="838.5" cy="383.6" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="789.3" cy="553.0" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="1006.0" cy="325.9" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="1110.0" cy="480.3" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="791.1" cy="551.9" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="730.6" cy="571.4" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="835.7" cy="539.3" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="301.4" cy="562.0" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="748.7" cy="562.5" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="933.9" cy="220.5" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="947.0" cy="190.4" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="986.7" cy="190.8" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="799.0" cy="527.6" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="230.1" cy="562.5" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="463.4" cy="579.6" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="472.6" cy="614.5" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="422.2" cy="605.1" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="839.0" cy="387.1" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="864.1" cy="203.6" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="1111.2" cy="372.4" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="491.0" cy="575.9" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="735.8" cy="572.9" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="720.5" cy="630.3" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="1267.8" cy="198.1" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="734.0" cy="572.4" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="631.6" cy="660.3" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="852.2" cy="544.5" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="451.3" cy="544.3" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="881.7" cy="566.9" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="969.7" cy="349.4" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="958.3" cy="435.5" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="544.2" cy="476.8" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="811.9" cy="561.9" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="763.7" cy="578.1" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="1124.8" cy="323.7" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="859.6" cy="575.8" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="1121.1" cy="306.4" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="633.6" cy="645.4" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="422.4" cy="604.2" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="145.1" cy="622.5" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="453.0" cy="558.0" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="809.9" cy="562.5" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="1079.1" cy="356.8" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="728.8" cy="571.0" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="992.9" cy="613.7" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="675.2" cy="689.3" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<circle cx="492.1" cy="576.5" r="3.6" fill="white" stroke="#125a64" stroke-width="1.5"/>
+<path d="M351.7,449.0 l-55,-20" stroke="#7b9394" stroke-width="1"/><rect x="293.7" y="414.0" width="71.6" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="296.7" y="429.0" font-size="15" font-weight="bold" fill="#123f43">Tuen Mun</text>
+<path d="M145.1,622.5 l-45,25" stroke="#7b9394" stroke-width="1"/><rect x="97.1" y="632.5" width="47.0" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="100.1" y="647.5" font-size="15" font-weight="bold" fill="#123f43">Tai O</text>
+<path d="M301.4,562.0 l-65,-15" stroke="#7b9394" stroke-width="1"/><rect x="233.4" y="532.0" width="88.0" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="236.4" y="547.0" font-size="15" font-weight="bold" fill="#123f43">Tung Chung</text>
+<path d="M544.2,476.8 l-70,-10" stroke="#7b9394" stroke-width="1"/><rect x="471.2" y="451.8" width="55.2" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="474.2" y="466.8" font-size="15" font-weight="bold" fill="#123f43">Ma Wan</text>
+<path d="M453.0,558.0 l-100,10" stroke="#7b9394" stroke-width="1"/><rect x="350.0" y="553.0" width="112.6" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="353.0" y="568.0" font-size="15" font-weight="bold" fill="#123f43">Discovery Bay</text>
+<path d="M422.4,604.2 l-100,20" stroke="#7b9394" stroke-width="1"/><rect x="319.4" y="609.2" width="55.2" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="322.4" y="624.2" font-size="15" font-weight="bold" fill="#123f43">Mui Wo</text>
+<path d="M492.1,576.5 l-30,28" stroke="#7b9394" stroke-width="1"/><rect x="459.1" y="589.5" width="79.8" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="462.1" y="604.5" font-size="15" font-weight="bold" fill="#123f43">Peng Chau</text>
+<path d="M474.0,686.0 l-110,35" stroke="#7b9394" stroke-width="1"/><rect x="361.0" y="706.0" width="96.2" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="364.0" y="721.0" font-size="15" font-weight="bold" fill="#123f43">Cheung Chau</text>
+<path d="M730.6,571.4 l-85,45" stroke="#7b9394" stroke-width="1"/><rect x="642.6" y="601.4" width="63.4" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="645.6" y="616.4" font-size="15" font-weight="bold" fill="#123f43">Central</text>
+<path d="M748.7,562.5 l-95,-65" stroke="#7b9394" stroke-width="1"/><rect x="650.7" y="482.5" width="112.6" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="653.7" y="497.5" font-size="15" font-weight="bold" fill="#123f43">Tsim Sha Tsui</text>
+<path d="M763.7,578.1 l35,60" stroke="#7b9394" stroke-width="1"/><rect x="795.7" y="623.1" width="71.6" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="798.7" y="638.1" font-size="15" font-weight="bold" fill="#123f43">Wan Chai</text>
+<path d="M809.9,562.5 l45,35" stroke="#7b9394" stroke-width="1"/><rect x="851.9" y="582.5" width="96.2" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="854.9" y="597.5" font-size="15" font-weight="bold" fill="#123f43">North Point</text>
+<path d="M720.5,633.6 l40,20" stroke="#7b9394" stroke-width="1"/><rect x="757.5" y="638.6" width="71.6" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="760.5" y="653.6" font-size="15" font-weight="bold" fill="#123f43">Aberdeen</text>
+<path d="M631.6,660.3 l-80,35" stroke="#7b9394" stroke-width="1"/><rect x="548.6" y="680.3" width="47.0" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="551.6" y="695.3" font-size="15" font-weight="bold" fill="#123f43">Lamma</text>
+<path d="M830.1,673.3 l35,20" stroke="#7b9394" stroke-width="1"/><rect x="862.1" y="678.3" width="63.4" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="865.1" y="693.3" font-size="15" font-weight="bold" fill="#123f43">Stanley</text>
+<path d="M914.2,751.7 l15,10" stroke="#7b9394" stroke-width="1"/><rect x="926.2" y="746.7" width="55.2" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="929.2" y="761.7" font-size="15" font-weight="bold" fill="#123f43">Po Toi</text>
+<path d="M984.1,619.1 l35,20" stroke="#7b9394" stroke-width="1"/><rect x="1016.1" y="624.1" width="137.2" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="1019.1" y="639.1" font-size="15" font-weight="bold" fill="#123f43">Tung Lung Island</text>
+<path d="M958.3,435.5 l-85,-25" stroke="#7b9394" stroke-width="1"/><rect x="870.3" y="395.5" width="71.6" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="873.3" y="410.5" font-size="15" font-weight="bold" fill="#123f43">Sai Kung</text>
+<path d="M838.5,383.6 l-120,-15" stroke="#7b9394" stroke-width="1"/><rect x="715.5" y="353.6" width="96.2" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="718.5" y="368.6" font-size="15" font-weight="bold" fill="#123f43">Ma Liu Shui</text>
+<path d="M1121.1,306.4 l20,25" stroke="#7b9394" stroke-width="1"/><rect x="1138.1" y="316.4" width="63.4" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="1141.1" y="331.4" font-size="15" font-weight="bold" fill="#123f43">Tap Mun</text>
+<path d="M1267.8,198.1 l-120,-20" stroke="#7b9394" stroke-width="1"/><rect x="1144.8" y="163.1" width="120.8" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="1147.8" y="178.1" font-size="15" font-weight="bold" fill="#123f43">Tung Ping Chau</text>
+<path d="M864.1,203.6 l-100,-25" stroke="#7b9394" stroke-width="1"/><rect x="761.1" y="163.6" width="96.2" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="764.1" y="178.6" font-size="15" font-weight="bold" fill="#123f43">Sha Tau Kok</text>
+<path d="M986.7,190.8 l0,-35" stroke="#7b9394" stroke-width="1"/><rect x="983.7" y="140.8" width="129.0" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="986.7" y="155.8" font-size="15" font-weight="bold" fill="#123f43">Kat O / Ap Chau</text>
+<path d="M933.9,220.5 l-110,20" stroke="#7b9394" stroke-width="1"/><rect x="820.9" y="225.5" width="88.0" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="823.9" y="240.5" font-size="15" font-weight="bold" fill="#123f43">Lai Chi Wo</text>
+<rect x="55" y="882" width="20" height="14" fill="#dce7ce" stroke="#85987c"/><text x="83" y="895" font-size="17">Суша</text>
+<rect x="165" y="882" width="20" height="14" fill="#dceff6"/><text x="193" y="895" font-size="17">Море</text>
+<circle cx="297" cy="889" r="4" fill="white" stroke="#125a64"/><text x="310" y="895" font-size="17">Причал</text>
+<path d="M430 889h35" stroke="#167b8c" stroke-width="3"/><text x="475" y="895" font-size="17">Связь соседних остановок маршрута, НЕ путь судна</text>
+<text x="55" y="932" font-size="18" font-weight="bold">Отрезок может пересекать сушу: он показывает связь, а не судоходный проход.</text>
+<text x="55" y="963" font-size="16">Данные: TD / DATA.GOV.HK. Берега: Natural Earth 1:10m, public domain; упрощены. Не для навигации.</text>
+</g></svg>

@@ -59,6 +59,10 @@ def section(id, nav, eyebrow, title, body, foot='Обзор первоисточ
 hero = f'''<section class="slide" id="intro" aria-labelledby="title"><div class="hero"><div><p class="eyebrow">Гонконг / транспортная стратегия / 2026–2040+</p><h1 id="title">Много связей.<br>Меньше <em>расстояний.</em></h1><p class="lead">От большого транспортного узла — до удобного пути пешком. Как Гонконг соединяет развитие рельсовой сети, зелёный транспорт и повседневную доступность.</p><div class="pills"><span>3 темы · 6 стратегий · 25 рекомендаций</span><span>Документ от 6 февраля 2026</span><span>Фото увеличиваются по клику</span></div><a class="cta" href="#questions">Шесть вопросов к стратегии ↓</a>{source(1, 'Официальный оригинал на английском')}<p class="small">Русскоязычная тематическая презентация, не полный перевод и не отчёт о выполнении. Основа — Transport Strategy Blueprint; контекст — публикации TLB. Источники проверены 5 декабря 2026 года.</p></div><div class="hero-picture">{photo('boardwalk-09.jpg','East Coast Boardwalk: путь вдоль бухты под автомобильной эстакадой.','Официальная публикация 23.01.2025; точная дата съёмки не указана.')}</div></div><div class="slide-foot"><span>ГОРОД БЛИЖЕ · Гонконг / Hong Kong / 香港</span><span class="slide-number"></span></div></section>'''
 sections.append(('intro', 'Начало', hero))
 sections.append(('geography', 'Карты и панорама', (ASSETS / 'geography-content.html').read_text(encoding='utf-8')))
+network = (ASSETS / 'network-content.html').read_text(encoding='utf-8')
+network = network.replace('<!-- mobility-photos -->', (ASSETS / 'mobility-photos.html').read_text(encoding='utf-8'))
+sections.append(('transport-maps', 'Транспортные карты', network))
+sections.append(('historical-maps', 'Исторические карты', (ASSETS / 'history-content.html').read_text(encoding='utf-8')))
 
 questions = [
 ('responsibility','Кто составляет и кто реализует?','TLB, Transport Department, технический разработчик Arup и операторы.'),
@@ -149,7 +153,7 @@ body = cards([
 ('ДОЛГОСРОЧНЫЙ КАРКАС','«8 вертикальных + 8 горизонтальных»','Это совокупная схема: 5 вертикальных и 5 горизонтальных железнодорожных коридоров плюс 3 и 3 дорожных. Не шестнадцать новых линий метро.'),
 ('НОВЫЕ ТЕРРИТОРИИ','Northern Metropolis','Транспорт поддерживает новую застройку, рабочие места и связь с Шэньчжэнем. Сеть проектируется вместе с землепользованием.'),
 ('БЛИЖАЙШИЕ ШАГИ','От стройки к новым связям','В плане 2026–2027 — Kwu Tung на East Rail и полный Route 6. В 2028–2032 — продолжения Tung Chung и Tuen Mun South, Oyster Bay, Hung Shui Kiu и другие проекты.')])
-body += gallery(diagram(43,'Карты коридоров из стратегии 2026: инфраструктурный каркас.'),photo('rail-01.jpg','Строительство станции Kwu Tung: визит железнодорожной подкомиссии законодательного совета.','Событие 26.11.2024 · HKSAR.'))
+body += gallery(diagram(43,'Транспортные коридоры Гонконга и связи с Шэньчжэнем: концептуальная схема, не точная географическая карта.'),photo('rail-01.jpg','Строительство станции Kwu Tung: визит железнодорожной подкомиссии законодательного совета.','Событие 26.11.2024 · HKSAR.'))
 body += source(114) + other('en-01','Железнодорожная сеть · справка ноября 2026')
 section('rail','Рельсовый каркас','Меры 01 / Большая сеть','Сначала связи.<br><em>Затем — новые возможности.</em>',body)
 
@@ -158,7 +162,8 @@ body = cards([
 ('2033–2034','East Kowloon и South Island West','Ориентиры: East Kowloon — 2033 или раньше; South Island Line (West) — 2034 или раньше. Это планы ввода, не действующие линии.'),
 ('ТРАНСГРАНИЧНЫЕ СВЯЗИ','Northern Link и Qianhai','Northern Link, включая ответвление к новому Huanggang Port, — 2034 или раньше; Hung Shui Kiu–Qianhai — ориентир 2035. Сроки и параметры уточняются по проектам.')])
 body += photo('works-08.jpg','Стройплощадка Tung Chung West: пример строительства рельсовой инфраструктуры, не изображение будущей системы Kai Tak.','Событие 14.06.2025 · HKSAR.')
-body += source(115) + source(43,'Карта перспективных связей')
+body += (ASSETS / 'project-glossary.html').read_text(encoding='utf-8')
+body += source(115) + source(43,'Карта перспективных связей') + source(58,'Умные зелёные системы · рекомендация 6')
 section('projects','Проекты и сроки','Меры 01 и 06 / Проектный горизонт','Новые системы —<br><em>поэтапно, не одновременно.</em>',body)
 
 body = cards([
@@ -185,6 +190,7 @@ body += gallery(
     photo('adaptive-signals.jpg','Датчики системы адаптивного управления светофорами RTATSS: собирают данные о движении для подбора длительности зелёного сигнала. На фото — оборудование, не сам светофор.','Публикация 23.11.2025 · news.gov.hk; дата съёмки не указана.'),
     photo('junction-nathan-argyle.jpg','Крупный городской перекрёсток Nathan Road / Argyle Street, Mong Kok: автобусы, пешеходные потоки и светофорные переходы. Снимок не подтверждает наличие здесь RTATSS.','Съёмка 23.01.2025.'))
 body += gallery(photo('toll-02.jpg','Оборудование HKeToll в Tsing Sha: оплата без остановки у кабины.','Публикация 26.04.2023; точная дата съёмки не указана.'),photo('works-04.jpg','Диспетчерская Central Kowloon Bypass (Yau Ma Tei Section).','Событие 14.06.2025 · HKSAR.')) + source(117) + source(118)
+body += (ASSETS / 'hketoll-content.html').read_text(encoding='utf-8')
 section('digital','Цифровое управление','Меры 13 и 16 / Данные и эксплуатация','Управлять существующим —<br><em>тоже развивать транспорт.</em>',body)
 
 body = cards([
@@ -247,6 +253,7 @@ body = cards([
 ('ГОСУДАРСТВЕННЫЙ ФЛОТ','55% дизельных судов','Цель к 2026: перевести 55% дизельного государственного флота на зелёное топливо, включая биодизель в низкой концентрации, при доступности топлива. Важны поставки, стандарты, безопасность и обучение.')])
 body += note('Отдельная программа.', 'Эти показатели взяты из Action Plan on Green Maritime Fuel Bunkering 2024, а не из таблицы пассажирской стратегии 2026. Базовые годы и охват нельзя смешивать.')
 body += maritime_photo() + '<div class="source-line">' + link(docs['en-07']['resolved'] + '#page=6','Green Maritime Fuel Bunkering · цели, PDF с. 6') + '</div>' + other('en-08','Maritime and Port Development Strategy')
+body += (ASSETS / 'port-photo.html').read_text(encoding='utf-8')
 section('maritime','Морская стратегия','Дополняющие документы / Порт и топливо','Зелёный транспорт —<br><em>ещё и морской.</em>',body)
 
 body = cards([
@@ -349,8 +356,8 @@ section('sources','Все источники','Реестр / Полнота и 
 used_files = list(dict.fromkeys(__import__('re').findall(r'src="hongkong-assets/([^"/]+\.jpg)"', ''.join(x[2] for x in sections))))
 body = '<p class="lead">Реальные фото — официальные материалы и авторские снимки с Wikimedia Commons, включая исторические примеры. Даты указаны под каждым изображением. Схемы извлечены из стратегии и подписаны отдельно. Клик открывает увеличенную локальную копию.</p><ol class="photo-credits">'
 for file in used_files:
-    if file.startswith('geography-'):
-        continue  # Map and panorama credits are embedded in geography-content.html.
+    if file.startswith(('geography-', 'history-', 'network-', 'atlas-')) or file == 'maritime-terminal-2021.jpg':
+        continue  # These fragments include their own image credits.
     p=photo_index[file]
     body += f'<li><strong>{file}</strong> · {link(p["source"],"Публикация с исходной подписью")} · {link(p["image"],"Исходный файл")}</li>'
     if p.get('license'):
@@ -372,5 +379,6 @@ html = html.replace('tokyo-assets/tokyo.js', 'hongkong-assets/base.js')
 html = html.replace('<span><a href="index.html">На главную</a> · <a href="tokyo.html">Токио</a> · <a href="beijing.html">Пекин</a></span>', '<span><a href="#intro">К началу</a></span>')
 html = __import__('re').sub(r'<a href="beijing\.html#contents">.*?</a>', '', html)
 html = readable_html(html)
+html = html.replace('href="hongkong-assets/hongkong.css"', 'href="hongkong-assets/hongkong.css?v=20261206-photos-5"')
 (ROOT/'index.html').write_text(html,encoding='utf-8')
 print(f'Created index.html: {len(sections)} sections; {len(used_files)} unique photos')
