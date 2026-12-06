@@ -1,0 +1,1102 @@
+--- PDF PAGE 1 ---
+ 
+ 
+ 
+Transport and Housing Bureau 
+- Hong Kong 
+ 
+ 
+ 
+Phased Transition Approach for Air Traffic 
+Management System and Overall Transition 
+Readiness for ATC Replacement System 
+ 
+Reference THB(T)SE Q040/2015 
+ 
+ 
+PFI Stage 1 Assessment 
+ 
+Issue 1.2 
+May 2016 
+
+
+--- PDF PAGE 2 ---
+ 
+                                PFI Stage 1 Assessment 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+NATS Private – Commercial in Confidence 
+Page ii 
+ 
+Document Management 
+Publication details: 
+Customer Relationship: 
+Chris Danner 
+Title: 
+Client Relationship Manager Asia Pacific 
+Telephone no.: 
++44 (0) 7920 503569 
+E-mail: 
+chris.danner@nats.co.uk 
+ 
+Contract Delivery Manager: Colin Smith 
+Title: 
+Hd Solutions Strategy 
+Telephone no.: 
++44 (0) 1489 444541 
+E-mail: 
+colin.smith@nats.co.uk 
+ 
+ 
+Issue: 
+Version 1.2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+© NATS Ltd 2016 
+All rights reserved. No part of this document may be reproduced, stored in a retrieval system, or transmitted in any form or by 
+any means, electronic, mechanical photocopy, recording or otherwise without the prior permission of the Business 
+Development Director, NATS. 
+The circulation of NATS Protectively Marked information outside NATS is restricted.  Please do not redistribute this information 
+without first obtaining NATS’ permission.  Every effort should be made to prevent any unauthorized access to this information 
+and to dispose of it securely when no longer required.  NATS is not a public body and therefore has no duty under the UK 
+Freedom of Information Act (FOIA) and UK Environment Information Regulations (EIR) to release information.  NATS does 
+however appreciate that other organisations that receive NATS information could be subject to FOIA and EIR.  With this in 
+mind please do not release any NATS protectively marked information without prior consent from the author of the information 
+and exemptions could apply.  
+ 
+
+
+--- PDF PAGE 3 ---
+ 
+                                PFI Stage 1 Assessment 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+NATS Private – Commercial in Confidence 
+Page iii 
+ 
+Executive Summary 
+1. The Hong Kong Government has commissioned the construction and implementation 
+of a new Air Traffic Management System (ATMS). The new ATMS being installed at 
+the new Air Traffic Control Centre (ATCC) of CAD Headquarters is intended to replace 
+the existing system installed at Air Traffic Control Complex commissioned in 1998. 
+2. NATS was first engaged by the Transport and Housing Bureau of the Hong Kong 
+Special Administrative Region Government to assess system and staff readiness of 
+the new ATMS based on a “snapshot” review in December 2015 under a “big-bang” 
+implementation.  NATS suggested in the study the possibility of a Phased Functional 
+Implementation (PFI) of the new ATMS.  CAD accepted NATS’ recommended PFI and 
+is using a two-phase transition scheme.  Stage 1 of PFI is based on the initial 
+operational transition of the North Aerodrome Control Tower (N-TWR) for limited 
+hours per scheduled day with gradual extension to the remaining positions and 
+adjustment of operational period.  This is followed by a similar approach at the new 
+ATCC for various airspace sectors, culminating in the complete transition to full Air 
+Traffic Control (ATC) service with both the N-TWR and the new ATCC covering 24x7 
+operations (in Stage 2). 
+3. To support THB and CAD, NATS has been employed to provide independent 
+assessment of the operational readiness of the ATMS system, and also to review and 
+confirm the practicality of the overall PFI scheme and the readiness of the PFI Stage 
+1 (this report).   
+4. This study includes an assessment of the overall practicality of the PFI scheme, the 
+readiness of the operational transition of the PFI Stage 1 Configuration, and also an 
+update on the progress made by CAD on NATS’ recommendations during the 
+“snapshot” review back in December 2015 (Reference 1).  The report is based on 
+documentation made available to NATS between the end of the “snapshot” review up 
+to end April 2016 (with supplementary information provided in early May 2016) and 
+previous documentation and familiarity with the system established in conducting 
+“snapshot” review. 
+5. Overall, NATS notes that there is a volume of high quality, detailed work providing a 
+significant body of evidence to support all major aspects of the planned PFI.  As such 
+NATS believes CAD has an overall robust plan and approach to its ATMS transition. 
+Particular areas of good practice include: 
+a. CAD’s overall approach to ATC training, planning, and rostering which are 
+thorough and provide a comprehensive body of evidence; and 
+b. The ATMS safety case and associated documentation which provide a 
+comprehensive risk assessment and assurance process to undertake the PFI 
+scheme. 
+6. NATS has made two recommendations to support CAD’s planning and delivery of the 
+PFI. These two recommendations are made as a result of this report which is 
+accepted by CAD and corresponding actions have been in place to address them:- 
+a. Recommendation 2.1: To support the senior management team to maintain 
+and manage the overall progress through the PFI scheme, a single graphic of 
+overall progress (reporting progress, successes, risks and issues) across the 
+people, process, technology, communications and safety assurance should be 
+
+
+--- PDF PAGE 4 ---
+ 
+                                PFI Stage 1 Assessment 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+NATS Private – Commercial in Confidence 
+Page iv 
+ 
+created and maintained.  NATS believes this will accord greater clarity on 
+CAD's overall status of preparedness, as well as being a method of providing 
+oversight to third party auditors.  [NATS notes that CAD has accordingly 
+presented the progress, claim and supporting documentation for the overall 
+PFI practicality in the Claim, Argument, and Evidence (CAE) structure in 
+Appendix B.] 
+b. Recommendation 2.2: Previous experience in NATS of running systems in 
+parallel / shadow mode operations has highlighted the importance of 
+maintaining data integrity between two ‘live’ systems.  Discrepancies between 
+the data sets could potentially affect certain functions. NATS believes 
+particular importance should therefore be placed on confirmation that all data 
+supplied to the N-TWR by any ‘shadowed function’ is in line with the data at 
+S-TWR.  To support this, NATS proposes a specific activity and success 
+criterion within the PFI Stage 1 Configuration plan for a shadowing activity 
+prior to the initial PFI session and a specific objective/success criterion of each 
+PFI session to ensure data integrity across the two ‘live’ systems is 
+continuously monitored.  NATS noted and is satisfied that: 
+i. 
+CAD has been implementing respective supporting equipment, trained 
+staff, as well as procedures to carry out on-going data integrity checks to 
+monitor and maintain data integrity between the two “live” systems; and  
+ii. 
+CAD has consolidated the engineering / technical documentation 
+supporting equipment, staffing, procedures and mechanisms for data 
+checking with defined follow-up actions recorded. 
+7. Previous analysis raised recommendations for CAD to address.  NATS has found that, 
+as a result of the continued good work within the CAD delivery, all recommendations 
+for the purposes of PFI Stage 1 configuration have been addressed.  It is also noted 
+that CAD has been addressing the remaining recommendations that do not affect the 
+PFI Stage 1 and are on track for closure.  NATS will conduct a further review during 
+Stage 2 assessment as planned. 
+8. In undertaking this review, NATS has conducted analysis for a total of 12 elements in 
+4 key aspects listed below (see Section 3.2 for details): 
+a) The overall practicality of the PFI Scheme; 
+b) Integrity and Validation of Safety Documentation in support of PFI (including 
+the ATMS Safety Case); 
+c) 
+ATC / Engineering Procedures and Contingency; and  
+d) ATC / Engineering Training. 
+9. NATS concludes that 10 of these elements have been duly addressed and closed.  For 
+the remaining 2 elements, which are considered “living documents”, their finalisation 
+depend on the timing of on-going processes and activities.  NATS notes that the 
+finalisation process is under control and within the established process of CAD.  
+Accordingly, finalisation, review and closure of these 2 elements are expected prior 
+to commencement of PFI Stage 1. 
+10. NATS notes that CAD, based on NATS’ suggestion and CAD’s own assessment on the 
+overall system and operational readiness of the new ATC system, has decided to 
+adopt a PFI approach incrementally from June 2016 onwards.  This approach to 
+commence PFI at N-TWR would minimise the impact from weather while allowing 
+more time for ATC staff to familiarise themselves with the system’s functions and 
+
+
+--- PDF PAGE 5 ---
+ 
+                                PFI Stage 1 Assessment 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+NATS Private – Commercial in Confidence 
+Page v 
+ 
+operations in phases, and help minimise the risk of providing full functional services 
+in October/November2016. 
+11. Phased introductions of major system changes are used as standard practice within 
+NATS, utilising ‘shadowing’ and live ‘operational services’, within a defined and well-
+controlled operating environment (COE) under the International Civil Aviation 
+Organisation (ICAO) Safety Management Regime. 
+12. NATS compliments CAD on the amount of work carried out to a detailed level in 
+preparation for PFI.  NATS believes CAD has an overall robust, achievable plan and 
+approach to the phased transition of the new ATMS.  The body of evidence provided 
+to NATS has demonstrated that CAD is addressing the PFI scheme in a practical and 
+complete manner.  As CAD has presented the progress, claim and supporting 
+documentation for the overall PFI practicality according to the CAE model, NATS is 
+satisfied that CAD is on track to commence in June 2016. 
+ 
+ 
+
+
+--- PDF PAGE 6 ---
+ 
+                                PFI Stage 1 Assessment 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+NATS Private – Commercial in Confidence 
+Page vi 
+ 
+ 
+Table of Contents 
+ 
+TABLE OF CONTENTS ........................................................................................ VI 
+SECTION 1: INTRODUCTION............................................................................... 1 
+1.1 
+DOCUMENT SCOPE....................................................................................... 1 
+SECTION 2: PFI CONFIGURATION ...................................................................... 2 
+2.1 
+STAGE 1 HIGH LEVEL DESCRIPTION .................................................................. 2 
+SECTION 3: ANALYSIS OF PFI STAGE 1 CONFIGURATION .................................. 3 
+3.1 
+METHODOLOGY ........................................................................................... 3 
+3.2 
+OVERALL PRACTICALITY OF PFI SCHEME ............................................................. 4 
+3.3 
+INTEGRITY AND VALIDATION OF SAFETY DOCUMENTATION IN SUPPORT OF PFI (INCLUDING 
+ATMS SAFETY CASE) ............................................................................................. 6 
+3.4 
+ATC / ENGINEERING PROCEDURES AND CONTINGENCY ............................................ 7 
+3.5 
+ATC / ENGINEERING TRAINING ....................................................................... 8 
+SECTION 4: CONCLUSION, OUTCOMES AND BEST PRACTICE 
+RECOMMENDATIONS .......................................................................................... 9 
+REFERENCES .................................................................................................... 11 
+APPENDIX A: STAGE 1 ANALYSIS ..................................................................... 12 
+APPENDIX B: PFI CLAIM, ARGUMENT, EVIDENCE (CAE) STRUCTURED NOTATION
+......................................................................................................................... 13 
+  
+
+
+--- PDF PAGE 7 ---
+ 
+NATS Private – Commercial in Confidence 
+Page 1 
+ 
+SECTION 1: Introduction 
+ 
+1.1 
+Document Scope 
+The Hong Kong Government has commissioned the construction and implementation of a 
+new Air Traffic Management System (ATMS). The new ATMS being installed at the new 
+Air Traffic Control Centre (ATCC) of CAD Headquarters is intended to replace the existing 
+system installed at Air Traffic Control Complex commissioned in 1998.   
+CAD’s operational readiness and transition strategy has evolved, and as a result CAD is 
+now planning on the basis of a phased transition.  The phased transition scheme, 
+hereafter called Phased Functional Implementation (PFI), is based on the initial 
+operational transition of the North Aerodrome Control Tower (N-TWR) for limited hours 
+per scheduled day with gradual extension to the remaining positions and adjustment of 
+operational periods (Stage 1). This is followed by a similar approach at the new ATCC for 
+various airspace sectors, culminating in the complete transition to full Air Traffic Control 
+(ATC) service with both the N-TWR and the new ATCC covering 24x7 operations (Stage 
+2). 
+This document assesses the overall readiness and practicality of the operational 
+transition of the N-TWR within the PFI scheme by reviewing, including but not limited to, 
+the aspects of safety, ATC procedures, contingency procedures, training, maintenance 
+and supporting safety documentation covered under the ATMS Safety Case Report and 
+the relevant safety documents supporting transition readiness of PFI. 
+This document represents the Stage 1 assessment for the Tower Phased Functional 
+Implementation.  Section 2 provides the high level description of the PFI Stage 1 
+Configuration, and Section 3 provides the detailed assessment of the different elements 
+of the Stage 1 configuration.  Section 4 concludes the report and provides the outcomes 
+and best practice guidance.  
+ 
+
+
+--- PDF PAGE 8 ---
+ 
+NATS Private – Commercial in Confidence 
+Page 2 
+ 
+SECTION 2: PFI Configuration 
+2.1 
+Stage 1 High Level Description 
+The phased transition strategy to the new ATMS is based on two Stages.  This document 
+focuses on the PFI Stage 1 configuration. 
+The PFI Stage 1 configuration allows ATC executive control to be provided by the North 
+Tower (N-TWR), whilst the area control executive control is provided by the existing Area 
+Control Centre (ACC).  In order to provide the data to the N-TWR, the new ATMS is 
+running in parallel to the current ACC, with ATC staff inputting data to the new ATMS to 
+ensure that the system and staff in the N-TWR have the appropriate data to provide the 
+service.  In this configuration the current South-Tower (S-TWR) provides the hot stand-
+by (contingency) to the N-TWR i.e. S-TWR is on ‘shadowing’ mode during the designated 
+hours on scheduled days.  In order to enter this configuration there are clear entry 
+criteria and exit criteria.  This configuration is summarised in Figure 1 below. 
+ 
+Figure 1 
+Within the PFI Stage 1 configuration, a number of sessions are planned, with the precise 
+timing and nature of those sessions under active review (depending on the defined entry 
+criteria such as meteorological conditions). 
+ 
+
+
+--- PDF PAGE 9 ---
+ 
+NATS Private – Commercial in Confidence 
+Page 3 
+ 
+SECTION 3: Analysis of PFI Stage 1 Configuration 
+3.1 
+Methodology 
+The analysis is based on documentation made available to NATS between the end of the 
+“snapshot” review of Phase 1 study in December 2015 and up to end April 2016 (with 
+supplementary information provided in early May 2016) and previous documentation and 
+familiarity with the system established in delivery of Phase 1 study.   
+Within the analysis NATS was tasked to respond to the following 4 key aspects: 
+x 
+The overall practicality of the PFI Scheme; 
+x 
+Integrity and Validation of Safety Documentation in support of PFI (including the 
+ATMS Safety Case); 
+x 
+ATC / Engineering Procedures and Contingency; and 
+x 
+ATC / Engineering Training. 
+Supporting points, in the form of questions, being used to assess these aspects within 
+the study are detailed in Appendix A.  Where applicable the review is also supported by 
+information and evidence from previous activities from the Operational Readiness Review 
+of ATMS undertaken in December 2015.  Each of these points will be discussed in Section 
+3.2, highlighting key findings from the documentation review, and associated points that 
+need clarification from CAD as well as CAD’s corresponding responses, which include 
+clarification, additional information and/or action from CAD. 
+The review was achieved through assessing the following: 
+x Safety and related safety documentation;  
+x ATC procedures; 
+x Resourcing Plans;  
+x Contingency Procedures;  
+x Training; 
+x Maintenance and Engineering procedures; and 
+x Documents supporting transition readiness of PFI. 
+NATS has assessed the integrity, reasonableness, implementation of CAD’s responses 
+and, if outstanding, the potential impact for such items on PFI Stage 1 and the overall 
+PFI scheme.  This information is provided under the “Summary of Documentation 
+Review” column.  The assessed result of such items is registered under the “Status” 
+column. 
+ 
+ 
+ 
+
+
+--- PDF PAGE 10 ---
+ 
+NATS Private – Commercial in Confidence 
+Page 4 
+ 
+3.2 
+Overall Practicality of PFI Scheme 
+Ref 
+Question 
+Summary of Documentation Review 
+Status 
+S1.1 
+Are Resourcing 
+Plans for all 
+(ATC) required 
+positions in 
+place? 
+Consideration: A staffing plan, with detailed arrangements, 
+for PFI sessions has been produced. Detailed plans are in place 
+for PFI Stage 1 sessions. 
+ 
+Assessment: NATS views that the plans are in place and the 
+ATC staffing plan is robust. 
+ 
+CLOSED 
+S1.2 
+Are Resourcing 
+Plans for all 
+(Engineering) 
+required 
+positions in 
+place? 
+Consideration: An Engineering resource plan equivalent to 
+the ATC Resource Plan for PFI has been produced. The 
+information provided for Engineering resource relates to the 
+manpower resources required to support the transition and 
+technical staff needed for PFI sessions in Stage 1.  
+ 
+ 
+Assessment: NATS views that the plans are in place and the 
+ATC staffing plan is robust.  
+ 
+CLOSED 
+ 
+S1.3 
+Are there 
+problem raising 
+and tracking 
+linked to the 
+appropriate 
+phase of 
+implementation
+?  
+Consideration: The CAD Transition Review meeting includes 
+both ATC and engineering representation.  NATS also notes 
+that a single database is employed, which CAD manages and 
+prioritises issues associated with PFI for information integrity, 
+timeliness and correctness.  
+ 
+Assessment: NATS views that such a process is in place and 
+effective. 
+CLOSED 
+S1.4 
+Is there a 
+lesson learning 
+review process 
+in place for 
+each PFI?  
+Consideration: The process is in place to review and manage 
+lessons learnt, if any. This includes high level success criteria 
+and specific success criteria defined for each session. 
+ 
+Assessment: NATS views that such a process is in place and 
+effective. 
+ 
+CLOSED 
+ 
+ 
+S1.5 
+Does the plan 
+of activity have 
+clear scope, 
+timing and 
+deliverables / 
+success criteria?  
+(Does the plan 
+of activity have 
+clear equipment 
+and test 
+dependencies, 
+scope, timing 
+and deliverables 
+/ success 
+criteria?) 
+Consideration: There are details of the processes to be used 
+for the PFI Stage 1 – these cover the pre-PFI activities and the 
+processes 
+used 
+to 
+confirm 
+equipment 
+availability 
+and 
+readiness. The processes include Engineering representation 
+via the Responsible Officer (RO) of equipment (AESD/ATMD), 
+the engineers and procedures.  
+ 
+In relation to the equipment and test dependencies, the ability 
+of the ATMS to be used for shadowing and provision of feed 
+data is supported by previous shadowing experience.  
+ 
+It is recognised that some of these documents are by nature 
+“living documents” and require base lining and/or updates for 
+PFI Stage 1.  
+ 
+The confidence in the ATMS to support the Tower EFPS 
+functionality for PFI Stage 1 and other functionality is further 
+improved by subsequent software builds verification, validation 
+evidence and additional test evidence.  
+ 
+There are a number of on-going minor technical aspects being 
+tracked and resolved in subsequent build verification tests via 
+regular meetings on the Phased Transition Approach, which 
+are part of the established processes.  
+ 
+Assessment: CAD is in action to ensure that documents that 
+are “living” by nature are finalised, updated if necessary, and 
+IN 
+PROGRESS 
+AND ON 
+TRACK FOR 
+PLANNED 
+STAGE 1 PFI 
+ 
+
+
+--- PDF PAGE 11 ---
+ 
+NATS Private – Commercial in Confidence 
+Page 5 
+ 
+communicated before commencement of the PFI Stage 1 
+Configuration, as per normal CAD process.  Noting the 
+comprehensive 
+nature 
+and 
+overall 
+readiness 
+of 
+these 
+documents, NATS is satisfied that the item is on course to 
+closure subject to the final review prior to commencement of 
+PFI to be registered in the updated Report. 
+ 
+S1.6 
+Does the plan 
+of activity have 
+clear scope, 
+timing and 
+deliverables / 
+success criteria? 
+(Does the plan 
+of activity have 
+clear scope, 
+timing and 
+deliverables / 
+success criteria 
+for completion 
+of safety 
+assurance) 
+Consideration: The processes for entering and establishing 
+the PFI Stage 1, which include checks to ensure the required 
+safety 
+management 
+activities, 
+have 
+been 
+satisfactorily 
+completed. It is recognised that some of these documents are 
+by nature “living documents” and require base lining and/or 
+amendment for PFI Stage 1.  
+ 
+Assessment: CAD is in action to ensure that documents that 
+are “living” by nature are finalised, updated if necessary, and 
+communicated before commencement of the PFI Stage 1 
+Configuration, as per CAD established process.  By the degree 
+of completeness of such documents, NATS is satisfied that the 
+item is on course to closure subject to the final review prior to 
+commencement of PFI. 
+ 
+IN 
+PROGRESS 
+AND ON 
+TRACK FOR 
+PLANNED 
+STAGE 1 PFI 
+ 
+ 
+ 
+ 
+
+
+--- PDF PAGE 12 ---
+ 
+NATS Private – Commercial in Confidence 
+Page 6 
+ 
+3.3 
+Integrity and Validation of Safety Documentation in support of PFI 
+(including ATMS Safety Case) 
+Ref 
+Question 
+Summary of Documentation Review 
+Status 
+S1.7 
+Have safety 
+documentation 
+and the 
+relevant 
+supporting 
+documents 
+been reviewed 
+for their 
+integrity and 
+validity? 
+ 
+Consideration: Safety Case Assessment Reports (SCARS) 
+have been made available and these follow the CAD Safety 
+Management System process. The SCARS undertaken include 
+the record of the Subject Matter Experts (SMEs) involved.  
+ 
+There are a comprehensive set of SCARS made available as 
+part of this review.  It is noted that confidence is gained as 
+CAD has identified the requisite areas using the related Project 
+and Transition mechanisms and associated forums.  
+ 
+ 
+The majority of these elements are available for the PFI Stage 
+1, though they are spread across a large number of 
+documents, which makes the assessment of completeness and 
+robustness challenging.  
+ 
+To address this CAD has now developed a single graphical 
+argument for PFI that shows how each element comes 
+together to form a complete picture of the assurance (see 
+Appendix B). This is reflected in Recommendation 2.1.  
+ 
+Assessment: With the action taken by CAD in the preceding 
+paragraph, NATS views that this item is closed. 
+ 
+CLOSED 
+
+
+--- PDF PAGE 13 ---
+ 
+NATS Private – Commercial in Confidence 
+Page 7 
+ 
+3.4 
+ATC / Engineering Procedures and Contingency  
+Ref 
+Question 
+Summary of Documentation Review 
+Status 
+S1.8 
+Are Plans for 
+both Transition 
+into and 
+reversion from 
+PFI sessions 
+robust? (ATC) 
+Consideration: The reversion to the normal system is 
+deemed to be the reverse of the transition, either at the 
+planned time or due to a contingency situation. The ability to 
+revert has been considered in the ATC Operational Transition 
+Plan and the SCARS.  
+ 
+The advanced publishing of the specific transition and 
+reversion procedures, such as coordination with approach, 
+CDC and use of the speakers are established normal practice 
+in CAD.  
+ 
+Assessment: NATS views that such plans are in place. 
+ 
+CLOSED 
+ 
+S1.9 
+Are Plans for 
+both Transition 
+into and 
+reversion from 
+PFI sessions 
+robust? 
+(Engineering) 
+Consideration: The reversion to the normal system is 
+deemed to be the reverse of the transition, either at the 
+planned time or due to a contingency situation. The ability to 
+revert has been considered in the ATC Operational Transition 
+Plan and the SCARS.  
+ 
+CAD has reviewed the overall documentation to ensure that 
+roles and titles for those responsible for calling off the PFI and 
+reverting are clearly defined and consistent.  
+ 
+Assessment: NATS views that this item is closed. 
+ 
+CLOSED 
+S1.10 
+Are the ATC 
+Procedures 
+identified for 
+PFI and 
+implemented as 
+required? 
+Consideration: Safety assurance is provided in SCARS Report 
+Operational Trial of the new ATMS in the North Air Traffic 
+Control Tower  
+ 
+Assessment: NATS views that this item is closed. 
+ 
+CLOSED 
+ 
+ 
+ 
+
+
+--- PDF PAGE 14 ---
+ 
+NATS Private – Commercial in Confidence 
+Page 8 
+ 
+3.5 
+ATC / Engineering Training 
+Ref 
+Question 
+Summary of Documentation Review 
+Status 
+S1.11 
+Are ATC 
+procedures, 
+contingency 
+procedures and 
+ATC training in 
+place? 
+Consideration: OPS Transition procedures will be published 
+in advance to allow controllers to become familiar with them 
+prior to OPS Transition. These procedures will enable 
+controllers to brief themselves, feel comfortable with their 
+ability to perform OPS Transition and have the opportunity to 
+ask questions of the OPS Transition experts prior to the 
+session.  
+ 
+Paper copies of these procedures should be provided at all 
+CWPs in case staff need to refer to them during OPS 
+Transition. The Training Plan for the tower controllers has been 
+provided.  
+ 
+Assessment: NATS views that this item is closed. 
+ 
+CLOSED 
+S1.12 
+Are engineering 
+procedures, 
+contingency 
+procedures and 
+engineering 
+training in 
+place? 
+Consideration: Engineering and technical staff have 
+undertaken training courses to maintain and support the 
+systems associated with PFI stage 1; with 21 competent 
+technical staff dedicated to the new ATMS available to support 
+the PFI commencing June 2016.  
+ 
+Consideration has been given to providing an Engineering and 
+Technical staff briefing, including PFI Stage 1 specific training 
+or familiarisation for Engineering and Technical staff.  
+ 
+CAD has provided the plan for Engineering training (Training 
+Plan 2016 Rev 1 (PFI)) and briefing presentation. Any 
+Temporary Operating Instructions required will be issued and 
+briefed as per CAD established processes.  
+ 
+Assessment: NATS views that the procedures are in place. 
+ 
+CLOSED 
+ 
+ 
+
+
+--- PDF PAGE 15 ---
+ 
+NATS Private – Commercial in Confidence 
+Page 9 
+ 
+SECTION 4: Conclusion, Outcomes and Best 
+Practice Recommendations 
+ 
+Phased introduction of major system changes is a standard practice within NATS using 
+‘shadowing’ and live ‘operational services’ within defined and constrained operating 
+environments (COE).  The approach has been applied to 
+x 
+iFACTS – the introduction of controller tools and removal of paper flight strips to 
+London Area Control; 
+x 
+New Prestwick Centre – the transition of Area, Terminal, Oceanic and Military 
+Control Operations;  
+x 
+Electronic Flight Data (EFD) – the introduction of new controller tools and removal 
+of paper flight strips; and 
+x 
+Prestwick Upper Airspace – the introduction of new Controller tools and Flight Data 
+Processing. 
+NATS has completed an assessment of the overall practicality of the PFI scheme, the 
+readiness of the operational transition of the PFI Stage 1 Configuration, and also an 
+update on the progress made by CAD on recommendations made by NATS during the 
+“snapshot” review back in December 2015.  The analysis is based on documentation made 
+available to NATS between the end of “snapshot” review up to end April 2016 (with 
+supplementary information provided in early May 2016) and previous documentation and 
+familiarity with the system established in conducting “snapshot” review. 
+Overall, NATS notes that there is a volume of high quality, detailed work providing a 
+significant body of evidence to support all aspects of the planned PFI.  It is also noted that 
+CAD has been addressing the remaining recommendations resulting from the “snapshot” 
+review that do not affect the PFI Stage 1 and are on track for closure.  NATS will conduct a 
+further review during Stage 2 assessment as planned.  As such, NATS believes CAD has an 
+overall robust plan and approach to their ATMS transition. Particular areas of good practice 
+include: 
+x 
+CAD’s overall approach to ATC training, planning, and rostering which are thorough 
+and provide a comprehensive body of evidence; and 
+x 
+The ATMS safety case and associated documentation provide a comprehensive risk 
+assessment and assurance process to undertake the PFI scheme.  
+In noting the areas of good practice NATS has made two recommendations to support 
+CAD’s planning and delivery of the PFI.  
+a. Recommendation 2.1: To support the senior management team to maintain 
+and manage the overall progress through the PFI scheme, a single graphic of 
+overall progress (reporting progress, successes, risks and issues) across the 
+people, process, technology, communications and safety assurance should be 
+created and maintained.  NATS believes this will accord greater clarity on CAD's 
+overall status of preparedness, as well as being a method of providing oversight 
+to third party auditors.  [NATS notes that CAD has accordingly presented the 
+progress, claim and supporting documentation for the overall PFI practicality in 
+the Claim, Argument, and Evidence (CAE) structure, in Appendix B.] 
+b. Recommendation 2.2: Previous experience in NATS of running systems in 
+parallel / shadow mode operations has highlighted the importance of 
+maintaining data integrity between two ‘live’ systems.  Discrepancies between 
+the data sets could potentially affect certain functions. NATS believes particular 
+importance should therefore be placed on confirmation that all data supplied to 
+the N-TWR by any ‘shadowed function’ is in line with the data at S-TWR.  To 
+
+
+--- PDF PAGE 16 ---
+ 
+NATS Private – Commercial in Confidence 
+Page 10 
+ 
+support this NATS proposes a specific activity and success criterion within the 
+PFI Stage 1 Configuration plan for a shadowing activity prior to the initial PFI 
+session and a specific objective/success criterion of each PFI session to ensure 
+data integrity across the two ‘live’ systems is continuously monitored.  NATS 
+has noted and is satisfied that: 
+i. CAD has been implementing respective supporting equipment, trained 
+staff, as well as procedures to carry out on-going data integrity checks 
+to monitor and maintain data integrity between the two “live” systems; 
+and 
+ii. CAD has consolidated the engineering / technical documentation 
+supporting equipment, staffing, procedures and mechanisms for data 
+checking with defined follow-up actions recorded. 
+The body of evidence provided to NATS has demonstrated that CAD is addressing 
+the PFI scheme in a practical and complete manner.  As CAD has presented the 
+progress, claim, argument and supporting documentation for the overall PFI 
+practicality, NATS is satisfied that CAD is on schedule for the PFI Stage 1. 
+ 
+
+
+--- PDF PAGE 17 ---
+ 
+NATS Private – Commercial in Confidence 
+Page 11 
+ 
+References 
+Reference 
+Title 
+1.  
+Operational Readiness Assessment of the New Air Traffic Management System, D2 
+Final Report (Issue 1.2, 15/03/2016) 
+ 
+ 
+ 
+ 
+
+
+--- PDF PAGE 18 ---
+ 
+NATS Private – Commercial in Confidence 
+Page 12 
+ 
+Appendix A: Stage 1 Analysis 
+Required Phase 1 Study Scope 
+Supporting Questions 
+Practicality of the Overall PFI 
+Scheme 
+ 
+ 
+ 
+Are Resourcing Plans for all required positions (ATC 
+and Engineering) in place? 
+Are there problems raising and tracking linked to the 
+appropriate phase of implementation? 
+Does the plan of activity have clear scope, timing 
+and deliverables / success criteria? 
+Is there a lesson learning review process in place for 
+each PFI? 
+Integrity and Validation of Safety 
+Documentation in support of PFI 
+ 
+Have 
+safety 
+documentation 
+and 
+the 
+relevant 
+supporting documents been reviewed for their 
+integrity and validity? 
+ATC / Engineering Procedures & 
+Contingency 
+ 
+ 
+Are ATC / engineering procedures changes identified 
+for PFI and implemented as required; 
+Are Plans for both Transition into and reversion from 
+PFI sessions robust? 
+ATC / Engineering Training 
+Are ATC / engineering procedures, contingency 
+procedures, ATC and engineering training in place? 
+ 
+ 
+ 
+
+
+--- PDF PAGE 19 ---
+ 
+NATS Private – Commercial in Confidence 
+Page 13 
+ 
+Appendix B: PFI Claim, Argument, Evidence (CAE) Structured Notation 
+An ‘example’ generic structure for the PFI Stage 1 N-TWR Operations. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+This claim is addressed by the following argument:- 
+x The scope of the PFI session is known, agreed and 
+communicated to relevant parties. 
+x The 
+adequacy 
+of 
+the 
+‘People’, 
+‘Procedures’, 
+‘Equipment’ aspects needed to provide the PFI 
+session is demonstrated; and 
+x The 
+application 
+and 
+completion 
+of 
+ 
+safety 
+management processes for the PFI  operation; 
+Claim 2 
+‘People’ - The ATC, Engineering 
+and all related roles for the PFI are 
+sufficiently trained and available. 
+Claim 3 
+‘Procedures’’ - The ATC and 
+Engineering procedures for the PFI 
+are complete and available. 
+Top Claim 0 
+The Phased Functional Implementation (PFI) Session is practical. 
+Claim 4 
+‘Equipment’’ - The Engineered 
+system can support the PFI 
+ti
+Claim 1 
+The scope of the PFI session is 
+known, agreed and communicated 
+Claim 5 
+The Safety management processes 
+to control hazards and risks have 
+been applied and completed.  
+NOTE: Need to have confidence that 
+all the relevant stakeholders 
+involved with the PFI session 
+understand the scope, aims and 
+arrangements for the PFI session 
+including reversion and fallback, and 
+that issues can be raised and 
+lessons learned from each session. 
+NOTE: Need to have confidence that 
+the core Training and any PFI 
+specific training / familiarisation for 
+ATC and Engineering is planned and 
+will be completed, and that required 
+resources are planned and available 
+for PFI session. 
+NOTE: Need to have confidence that 
+the required procedures and 
+instructions for ATC and Engineering 
+are sufficient, complete and 
+consistent for pre-entry, entry to the 
+session, operation during the 
+session, exit / reversion from the 
+session, and that these are trained 
+and briefed. 
+NOTE: Need to have confidence that the ATMS and 
+all related equipment are shown to support the PFI 
+operation sufficiently, that data presented will be 
+accurate and timely, that voice communications  
+(Ground-Ground and Ground –Air) are effective, 
+that there is no negative interference between 
+shadowing and Ops systems, that fallback and 
+reversion arrangements are effective and that any 
+system limitations / shortcomings are known and 
+mitigated. 
+NOTE: Need to have confidence that 
+the required safety management 
+processes have been applied by 
+relevant SMEs, including the 
+identification of Hazards associated 
+with the operation and that effective 
+control measure and mitigations 
+have been implemented to control 
+the hazards and associated risks. 
+Evidence 
+1. Entry & Exit criteria (planned and unplanned)  
+2. Transition planning and program scheduling 
+3. Briefing materials and briefing attendance record 
+4. Pre-implementation processes 
+Evidence 
+1. Training for operational staff and training records 
+2. Training for technical staff and training records 
+3. Briefing materials and attendance record 
+4. Planning for operational staff deployment for PFI 
+5. Planning for technical staff deployment for PFI  
+6. Pre-implementation meetings & resource 
+Evidence 
+1. ATC Procedures for Ops and Shadowing staff 
+(including temporary instructions) 
+2. Engineering Procedures (including temporary 
+instructions)  
+3. Procedures to cover steady state and fallbacks 
+Evidence 
+1. Entry & Exit criteria (planned and unplanned)  
+2. Safety Case and SCARS for the engineered system 
+aspects  
+3. Test Evidence  
+4. Evidence of  the PFI configuration to enable shadowing
+entry and exit from the session is understood including 
+any limitations / shortcomings 
+Evidence 
+1. ATMS Safety Case  
+2. SCARS Reports  
+3. Mitigations measures  in place (e.g. 
+procedures, instructions, training, 
+resources) 

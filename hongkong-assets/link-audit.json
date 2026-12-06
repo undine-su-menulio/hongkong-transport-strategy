@@ -1,0 +1,626 @@
+[
+  {
+    "title": "香港便覽－鐵路網絡（2026年11月）",
+    "url": "https://www.tlb.gov.hk/tc/publications/transport/publications/railwaynetworkNov2026.html",
+    "key": "tc-01",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/tc/publications/transport/publications/railwaynetworkNov2026.html",
+    "extract": "hongkong-assets/documents/tc-01.txt"
+  },
+  {
+    "title": "運輸策略藍圖",
+    "url": "https://www.tlb.gov.hk/doc/Transport Strategy Blueprint (Chinese).pdf",
+    "key": "tc-02",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/doc/Transport%20Strategy%20Blueprint%20(Chinese).pdf",
+    "pages": 124,
+    "extract": "hongkong-assets/documents/tc-02.txt"
+  },
+  {
+    "title": "物流業ESG發展路線圖",
+    "url": "https://www.tlb.gov.hk/doc/TLB_ESG Roadmap_2025_TC.pdf",
+    "key": "tc-03",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/doc/TLB_ESG%20Roadmap_2025_TC.pdf",
+    "pages": 28,
+    "extract": "hongkong-assets/documents/tc-03.txt"
+  },
+  {
+    "title": "運輸基建及物流發展",
+    "url": "https://www.tlb.gov.hk/tc/publications/transport/publications/transport_infrastructure_and_logistics_development.html",
+    "key": "tc-04",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/tc/publications/transport/publications/transport_infrastructure_and_logistics_development.html",
+    "extract": "hongkong-assets/documents/tc-04.txt"
+  },
+  {
+    "title": "香港主要運輸基建發展藍圖",
+    "url": "https://www.tlb.gov.hk/doc/Hong Kong Major Transport Infrastructure Development Blueprint (Chinese).pdf",
+    "key": "tc-05",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/doc/Hong%20Kong%20Major%20Transport%20Infrastructure%20Development%20Blueprint%20(Chinese).pdf",
+    "pages": 76,
+    "extract": "hongkong-assets/documents/tc-05.txt"
+  },
+  {
+    "title": "現代物流發展行動綱領",
+    "url": "https://www.tlb.gov.hk/doc/現代物流發展行動綱領.pdf",
+    "key": "tc-06",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/doc/%E7%8F%BE%E4%BB%A3%E7%89%A9%E6%B5%81%E7%99%BC%E5%B1%95%E8%A1%8C%E5%8B%95%E7%B6%B1%E9%A0%98.pdf",
+    "pages": 76,
+    "extract": "hongkong-assets/documents/tc-06.txt"
+  },
+  {
+    "title": "綠色船用燃料加注行動綱領",
+    "url": "https://www.tlb.gov.hk/doc/綠色船用燃料加注行動綱領.pdf",
+    "key": "tc-07",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/doc/%E7%B6%A0%E8%89%B2%E8%88%B9%E7%94%A8%E7%87%83%E6%96%99%E5%8A%A0%E6%B3%A8%E8%A1%8C%E5%8B%95%E7%B6%B1%E9%A0%98.pdf",
+    "pages": 44,
+    "extract": "hongkong-assets/documents/tc-07.txt"
+  },
+  {
+    "title": "海運及港口發展策略行動綱領",
+    "url": "https://www.tlb.gov.hk/tc/publications/transport/publications/海運及港口發展策略行動綱領_web.pdf",
+    "key": "tc-08",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/tc/publications/transport/publications/%E6%B5%B7%E9%81%8B%E5%8F%8A%E6%B8%AF%E5%8F%A3%E7%99%BC%E5%B1%95%E7%AD%96%E7%95%A5%E8%A1%8C%E5%8B%95%E7%B6%B1%E9%A0%98_web.pdf",
+    "pages": 80,
+    "extract": "hongkong-assets/documents/tc-08.txt"
+  },
+  {
+    "title": "為中小學生制訂的物流業課程手冊",
+    "url": "https://www.tlb.gov.hk/tc/publications/transport/publications/[202504][ch]Handbook_on_Curriculum_for_Logistics_Industry.pdf",
+    "key": "tc-09",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/tc/publications/transport/publications/%5B202504%5D%5Bch%5DHandbook_on_Curriculum_for_Logistics_Industry.pdf",
+    "pages": 18,
+    "extract": "hongkong-assets/documents/tc-09.txt"
+  },
+  {
+    "title": "公共交通策略研究",
+    "url": "https://www.tlb.gov.hk/tc/psp/pressreleases/transport/land/2017/PTSS Final Report (Chi).pdf",
+    "key": "tc-10",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/tc/psp/pressreleases/transport/land/2017/PTSS%20Final%20Report%20(Chi).pdf",
+    "pages": 95,
+    "extract": "hongkong-assets/documents/tc-10.txt"
+  },
+  {
+    "title": "文字版本",
+    "url": "https://www.tlb.gov.hk/tc/publications/transport/publications/rds2014.pdf",
+    "key": "tc-11",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/tc/publications/transport/publications/rds2014.pdf",
+    "pages": 62,
+    "extract": "hongkong-assets/documents/tc-11.txt"
+  },
+  {
+    "title": "文字版本",
+    "url": "https://www.tlb.gov.hk/tc/publications/transport/publications/hk_move_ahead_txt.html",
+    "key": "tc-12",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/tc/publications/transport/publications/hk_move_ahead_txt.html",
+    "extract": "hongkong-assets/documents/tc-12.txt"
+  },
+  {
+    "title": "錄影帶版本",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/hkmovc.WMV",
+    "key": "tc-13",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/hkmovc.WMV",
+    "note": "Archived video: availability checked; not transcribed."
+  },
+  {
+    "title": "文字版本",
+    "url": "https://www.tlb.gov.hk/tc/publications/transport/publications/rds.pdf",
+    "key": "tc-14",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/tc/publications/transport/publications/rds.pdf",
+    "pages": 23,
+    "extract": "hongkong-assets/documents/tc-14.txt"
+  },
+  {
+    "title": "錄影帶版本",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/rds2000c.WMV",
+    "key": "tc-15",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/rds2000c.WMV",
+    "note": "Archived video: availability checked; not transcribed."
+  },
+  {
+    "title": "香港道路及鐵路發展",
+    "url": "https://www.tlb.gov.hk/tc/publications/transport/publications/hk_highway.html",
+    "key": "tc-16",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/tc/publications/transport/publications/hk_highway.html",
+    "extract": "hongkong-assets/documents/tc-16.txt"
+  },
+  {
+    "title": "運輸基建投資機會",
+    "url": "https://www.tlb.gov.hk/tc/publications/transport/publications/trans_investment.html",
+    "key": "tc-17",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/tc/publications/transport/publications/trans_investment.html",
+    "extract": "hongkong-assets/documents/tc-17.txt"
+  },
+  {
+    "title": "行車要安心「駕駛改進課程」幫到你",
+    "url": "http://www.td.gov.hk/tc/road_safety/safe_motoring_guides/driver_improvement_scheme/index.html",
+    "key": "tc-18",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/tc/road_safety/safe_motoring_guides/driver_improvement_scheme/index.html",
+    "extract": "hongkong-assets/documents/tc-18.txt"
+  },
+  {
+    "title": "乘搭校巴及保姆車安全守則",
+    "url": "https://www.tlb.gov.hk/tc/publications/transport/publications/school_transport.pdf",
+    "key": "tc-19",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/tc/publications/transport/publications/school_transport.pdf",
+    "pages": 2,
+    "extract": "hongkong-assets/documents/tc-19.txt"
+  },
+  {
+    "title": "毒駕及藥駕 - 切勿冒險",
+    "url": "https://www.tlb.gov.hk/tc/publications/transport/publications/drug_driving.pdf",
+    "key": "tc-20",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/tc/publications/transport/publications/drug_driving.pdf",
+    "pages": 8,
+    "extract": "hongkong-assets/documents/tc-20.txt"
+  },
+  {
+    "title": "顧己及人 記得著燈",
+    "url": "https://www.tlb.gov.hk/tc/publications/transport/publications/be_safe_be_bright_turn_on_the_lights_chi.pdf",
+    "key": "tc-21",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/tc/publications/transport/publications/be_safe_be_bright_turn_on_the_lights_chi.pdf",
+    "pages": 3,
+    "extract": "hongkong-assets/documents/tc-21.txt"
+  },
+  {
+    "title": "騎單車安全",
+    "url": "https://www.td.gov.hk/filemanager/tc/content_173/cycling_safety_2020_chi.pdf",
+    "key": "tc-22",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/filemanager/tc/content_173/cycling_safety_2020_chi.pdf",
+    "pages": 16,
+    "extract": "hongkong-assets/documents/tc-22.txt"
+  },
+  {
+    "title": "手提電話暫放下安全駕駛莫談話",
+    "url": "http://www.td.gov.hk/tc/road_safety/safe_motoring_guides/your_car_is_not_a_phone_booth/index.html",
+    "key": "tc-23",
+    "status": 404,
+    "resolved": "https://www.td.gov.hk/tc/road_safety/safe_motoring_guides/your_car_is_not_a_phone_booth/index.html"
+  },
+  {
+    "title": "安全駕駛請勿超速",
+    "url": "http://www.td.gov.hk/tc/publications_and_press_releases/publications/free_publications/safe_speed_safe_drive__/",
+    "key": "tc-24",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/tc/publications_and_press_releases/publications/free_publications/safe_speed_safe_drive__/",
+    "extract": "hongkong-assets/documents/tc-24.txt"
+  },
+  {
+    "title": "銅鑼灣行人環境改善計劃",
+    "url": "http://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/causeway_bay/index.html",
+    "key": "tc-25",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/causeway_bay/index.html",
+    "extract": "hongkong-assets/documents/tc-25.txt"
+  },
+  {
+    "title": "中環行人環境改善計劃",
+    "url": "http://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/central_/index.html",
+    "key": "tc-26",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/central_/index.html",
+    "extract": "hongkong-assets/documents/tc-26.txt"
+  },
+  {
+    "title": "旺角行人環境改善計劃",
+    "url": "http://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/mong_kok/index.html",
+    "key": "tc-27",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/mong_kok/index.html",
+    "extract": "hongkong-assets/documents/tc-27.txt"
+  },
+  {
+    "title": "尖沙咀行人環境改善計劃",
+    "url": "http://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/tsim_sha_tsui_/index.html",
+    "key": "tc-28",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/tsim_sha_tsui_/index.html",
+    "extract": "hongkong-assets/documents/tc-28.txt"
+  },
+  {
+    "title": "深水埗行人環境改善計劃",
+    "url": "http://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/sham_shui_po/index.html",
+    "key": "tc-29",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/sham_shui_po/index.html",
+    "extract": "hongkong-assets/documents/tc-29.txt"
+  },
+  {
+    "title": "佐敦行人環境改善計劃",
+    "url": "http://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/jordan/index.html",
+    "key": "tc-30",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/jordan/index.html",
+    "extract": "hongkong-assets/documents/tc-30.txt"
+  },
+  {
+    "title": "赤柱行人環境改善計劃",
+    "url": "http://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/stanley/index.html",
+    "key": "tc-31",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/stanley/index.html",
+    "extract": "hongkong-assets/documents/tc-31.txt"
+  },
+  {
+    "title": "上水石湖墟行人環境改善計劃",
+    "url": "http://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/shek_wu_hui_sheung_shui/index.html",
+    "key": "tc-32",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/shek_wu_hui_sheung_shui/index.html",
+    "extract": "hongkong-assets/documents/tc-32.txt"
+  },
+  {
+    "title": "元朗行人環境改善計劃",
+    "url": "http://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/yuen_long/index.html",
+    "key": "tc-33",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/tc/transport_in_hong_kong/pedestrians/pedestrianisation/yuen_long/index.html",
+    "extract": "hongkong-assets/documents/tc-33.txt"
+  },
+  {
+    "title": "道路安全通訊",
+    "url": "http://www.td.gov.hk/tc/road_safety/road_safety_bulletin/index.html",
+    "key": "tc-34",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/tc/road_safety/road_safety_bulletin/index.html",
+    "extract": "hongkong-assets/documents/tc-34.txt"
+  },
+  {
+    "title": "二零二四年環保工作報告",
+    "url": "https://www.tlb.gov.hk/tc/publications/transport/publications/Environmental_Report_2024_tc.pdf",
+    "key": "tc-35",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/tc/publications/transport/publications/Environmental_Report_2024_tc.pdf",
+    "pages": 15,
+    "extract": "hongkong-assets/documents/tc-35.txt"
+  },
+  {
+    "title": "Hong Kong: The Facts - Railway Network (November 2026)",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/railwaynetworkNov2026.html",
+    "key": "en-01",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/railwaynetworkNov2026.html",
+    "extract": "hongkong-assets/documents/en-01.txt"
+  },
+  {
+    "title": "Transport Strategy Blueprint",
+    "url": "https://www.tlb.gov.hk/doc/Transport Strategy Blueprint (English).pdf",
+    "key": "en-02",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/doc/Transport%20Strategy%20Blueprint%20(English).pdf",
+    "pages": 124,
+    "extract": "hongkong-assets/documents/en-02.txt"
+  },
+  {
+    "title": "Roadmap for ESG Development for Logistics Industry",
+    "url": "https://www.tlb.gov.hk/doc/TLB_ESG Roadmap_2025_EN.pdf",
+    "key": "en-03",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/doc/TLB_ESG%20Roadmap_2025_EN.pdf",
+    "pages": 28,
+    "extract": "hongkong-assets/documents/en-03.txt"
+  },
+  {
+    "title": "Transport infrastructure and logistics development",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/transport_infrastructure_and_logistics_development.html",
+    "key": "en-04",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/transport_infrastructure_and_logistics_development.html",
+    "extract": "hongkong-assets/documents/en-04.txt"
+  },
+  {
+    "title": "Hong Kong Major Transport Infrastructure Development Blueprint",
+    "url": "https://www.tlb.gov.hk/doc/Hong Kong Major Transport Infrastructure Development Blueprint (English).pdf",
+    "key": "en-05",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/doc/Hong%20Kong%20Major%20Transport%20Infrastructure%20Development%20Blueprint%20(English).pdf",
+    "pages": 76,
+    "extract": "hongkong-assets/documents/en-05.txt"
+  },
+  {
+    "title": "Action Plan on Modern Logistics Development",
+    "url": "https://www.tlb.gov.hk/doc/Action Plan on Modern Logistics Development_e.pdf",
+    "key": "en-06",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/doc/Action%20Plan%20on%20Modern%20Logistics%20Development_e.pdf",
+    "pages": 84,
+    "extract": "hongkong-assets/documents/en-06.txt"
+  },
+  {
+    "title": "Action Plan on Green Maritime Fuel Bunkering",
+    "url": "https://www.tlb.gov.hk/doc/Action_Plan_on_Green_Maritime_Fuel_Bunkering.pdf",
+    "key": "en-07",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/doc/Action_Plan_on_Green_Maritime_Fuel_Bunkering.pdf",
+    "pages": 44,
+    "extract": "hongkong-assets/documents/en-07.txt"
+  },
+  {
+    "title": "Action Plan on Maritime and Port Development Strategy",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/Action_Plan_on_Maritime_and_Port_Development_Strategy_web.pdf",
+    "key": "en-08",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/Action_Plan_on_Maritime_and_Port_Development_Strategy_web.pdf",
+    "pages": 80,
+    "extract": "hongkong-assets/documents/en-08.txt"
+  },
+  {
+    "title": "Handbook on Curriculum on Logistics Industry for Primary and Secondary School Students",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/[202504][en]Handbook_on_Curriculum_for_Logistics_Industry.pdf",
+    "key": "en-09",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/%5B202504%5D%5Ben%5DHandbook_on_Curriculum_for_Logistics_Industry.pdf",
+    "pages": 18,
+    "extract": "hongkong-assets/documents/en-09.txt"
+  },
+  {
+    "title": "Public Transport Strategy Study",
+    "url": "https://www.tlb.gov.hk/eng/psp/pressreleases/transport/land/2017/Final Report (Eng).pdf",
+    "key": "en-10",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/psp/pressreleases/transport/land/2017/Final%20Report%20(Eng).pdf",
+    "pages": 102,
+    "extract": "hongkong-assets/documents/en-10.txt"
+  },
+  {
+    "title": "Operational Readiness Assessment Of The New Air Traffic Management System",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/NATS Phase 1 Report_B&W.pdf",
+    "key": "en-11",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/NATS%20Phase%201%20Report_B&W.pdf",
+    "pages": 31,
+    "extract": "hongkong-assets/documents/en-11.txt"
+  },
+  {
+    "title": "Phased Transition Approach for Air Traffic Management System and Overall Transition Readiness for ATC Replacement System -  PFI Stage 1 Assessment",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/HK ATMS PFI Stage 1 Report V1.2_B&W.pdf",
+    "key": "en-12",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/HK%20ATMS%20PFI%20Stage%201%20Report%20V1.2_B&W.pdf",
+    "pages": 19,
+    "extract": "hongkong-assets/documents/en-12.txt"
+  },
+  {
+    "title": "Phased Transition Approach for Air Traffic Management System and Overall Transition Readiness for ATC Replacement System - PFI Stage 2 and Full Transition Assessment",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/HK ATMS PFI Stage 2 and Full Transition Report (Final)_B&W.pdf",
+    "key": "en-13",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/HK%20ATMS%20PFI%20Stage%202%20and%20Full%20Transition%20Report%20(Final)_B&W.pdf",
+    "pages": 35,
+    "extract": "hongkong-assets/documents/en-13.txt"
+  },
+  {
+    "title": "Incident Report on Air Traffic Management System (ATMS)- Occurrence 27th October 2016",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/ATMS Occurrence 27th Oct Report V7 09112016 - clean_B&W.pdf",
+    "key": "en-14",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/ATMS%20Occurrence%2027th%20Oct%20Report%20V7%2009112016%20-%20clean_B&W.pdf",
+    "pages": 12,
+    "extract": "hongkong-assets/documents/en-14.txt"
+  },
+  {
+    "title": "Text Version",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/rds2014.pdf",
+    "key": "en-15",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/rds2014.pdf",
+    "pages": 77,
+    "extract": "hongkong-assets/documents/en-15.txt"
+  },
+  {
+    "title": "Text Version",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/hk_move_ahead_txt.html",
+    "key": "en-16",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/hk_move_ahead_txt.html",
+    "extract": "hongkong-assets/documents/en-16.txt"
+  },
+  {
+    "title": "Video Version",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/hkmove.WMV",
+    "key": "en-17",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/hkmove.WMV",
+    "note": "Archived video: availability checked; not transcribed."
+  },
+  {
+    "title": "Text Version",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/rds.pdf",
+    "key": "en-18",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/rds.pdf",
+    "pages": 23,
+    "extract": "hongkong-assets/documents/en-18.txt"
+  },
+  {
+    "title": "Video Version",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/rds2000e.WMV",
+    "key": "en-19",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/rds2000e.WMV",
+    "note": "Archived video: availability checked; not transcribed."
+  },
+  {
+    "title": "Highway and Railway Network of Hong Kong (August 2007)",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/hk_highway.html",
+    "key": "en-20",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/hk_highway.html",
+    "extract": "hongkong-assets/documents/en-20.txt"
+  },
+  {
+    "title": "Transport Infrastructure Investment Opportunities (August 2007)",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/trans_investment.html",
+    "key": "en-21",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/trans_investment.html",
+    "extract": "hongkong-assets/documents/en-21.txt"
+  },
+  {
+    "title": "Help Enhance Road Safety, Take the Driving Improvement Course",
+    "url": "http://www.td.gov.hk/en/road_safety/safe_motoring_guides/driver_improvement_scheme/index.html",
+    "key": "en-22",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/en/road_safety/safe_motoring_guides/driver_improvement_scheme/index.html",
+    "extract": "hongkong-assets/documents/en-22.txt"
+  },
+  {
+    "title": "School Transport Safety Rules",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/school_transport.pdf",
+    "key": "en-23",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/school_transport.pdf",
+    "pages": 2,
+    "extract": "hongkong-assets/documents/en-23.txt"
+  },
+  {
+    "title": "Drug Driving - Never Risk It!",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/drug_driving_en.pdf",
+    "key": "en-24",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/drug_driving_en.pdf",
+    "pages": 8,
+    "extract": "hongkong-assets/documents/en-24.txt"
+  },
+  {
+    "title": "Be Safe Be Bright Turn on the Lights",
+    "url": "http://www.td.gov.hk/filemanager/en/publication/be%20safe%20be%20bright%20turn%20on%20the%20lights%20eng.pdf",
+    "key": "en-25",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/filemanager/en/publication/be%20safe%20be%20bright%20turn%20on%20the%20lights%20eng.pdf",
+    "pages": 3,
+    "extract": "hongkong-assets/documents/en-25.txt"
+  },
+  {
+    "title": "Cycling Safety",
+    "url": "https://www.td.gov.hk/filemanager/en/content_173/cycling_safety_2020_eng.pdf",
+    "key": "en-26",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/filemanager/en/content_173/cycling_safety_2020_eng.pdf",
+    "pages": 16,
+    "extract": "hongkong-assets/documents/en-26.txt"
+  },
+  {
+    "title": "Your Car is not a phone booth...",
+    "url": "http://www.td.gov.hk/en/road_safety/safe_motoring_guides/your_car_is_not_a_phone_booth/index.html",
+    "key": "en-27",
+    "status": 404,
+    "resolved": "https://www.td.gov.hk/en/road_safety/safe_motoring_guides/your_car_is_not_a_phone_booth/index.html"
+  },
+  {
+    "title": "Safe Speed Safe Drive",
+    "url": "http://www.td.gov.hk/en/publications_and_press_releases/publications/free_publications/safe_speed_safe_drive__/",
+    "key": "en-28",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/en/publications_and_press_releases/publications/free_publications/safe_speed_safe_drive__/",
+    "extract": "hongkong-assets/documents/en-28.txt"
+  },
+  {
+    "title": "Pedestrian Schemes for Causeway Bay",
+    "url": "http://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/causeway_bay/index.html",
+    "key": "en-29",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/causeway_bay/index.html",
+    "extract": "hongkong-assets/documents/en-29.txt"
+  },
+  {
+    "title": "Pedestrian Schemes for Central",
+    "url": "http://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/central_/index.html",
+    "key": "en-30",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/central_/index.html",
+    "extract": "hongkong-assets/documents/en-30.txt"
+  },
+  {
+    "title": "Pedestrian Schemes for Mong Mok",
+    "url": "http://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/mong_kok/index.html",
+    "key": "en-31",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/mong_kok/index.html",
+    "extract": "hongkong-assets/documents/en-31.txt"
+  },
+  {
+    "title": "Pedestrian Schemes for Tsim Sha Tsui",
+    "url": "http://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/tsim_sha_tsui_/index.html",
+    "key": "en-32",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/tsim_sha_tsui_/index.html",
+    "extract": "hongkong-assets/documents/en-32.txt"
+  },
+  {
+    "title": "Pedestrian Schemes for Sham Shui Po",
+    "url": "http://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/sham_shui_po/index.html",
+    "key": "en-33",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/sham_shui_po/index.html",
+    "extract": "hongkong-assets/documents/en-33.txt"
+  },
+  {
+    "title": "Pedestrian Schemes for Jordan",
+    "url": "http://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/jordan/index.html",
+    "key": "en-34",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/jordan/index.html",
+    "extract": "hongkong-assets/documents/en-34.txt"
+  },
+  {
+    "title": "Pedestrian Schemes for Stanley",
+    "url": "http://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/stanley/index.html",
+    "key": "en-35",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/stanley/index.html",
+    "extract": "hongkong-assets/documents/en-35.txt"
+  },
+  {
+    "title": "Pedestrian Schemes for Shek Wu Hui, Sheung Shui",
+    "url": "http://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/shek_wu_hui_sheung_shui/index.html",
+    "key": "en-36",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/shek_wu_hui_sheung_shui/index.html",
+    "extract": "hongkong-assets/documents/en-36.txt"
+  },
+  {
+    "title": "Pedestrian Schemes for Yuen Long",
+    "url": "http://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/yuen_long/index.html",
+    "key": "en-37",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/pedestrianisation/yuen_long/index.html",
+    "extract": "hongkong-assets/documents/en-37.txt"
+  },
+  {
+    "title": "Road Safety Bulletin",
+    "url": "http://www.td.gov.hk/en/road_safety/road_safety_bulletin/index.html",
+    "key": "en-38",
+    "status": 200,
+    "resolved": "https://www.td.gov.hk/en/road_safety/road_safety_bulletin/index.html",
+    "extract": "hongkong-assets/documents/en-38.txt"
+  },
+  {
+    "title": "2024 Environmental Report",
+    "url": "https://www.tlb.gov.hk/eng/publications/transport/publications/Environmental_Report_2024_eng.pdf",
+    "key": "en-39",
+    "status": 200,
+    "resolved": "https://www.tlb.gov.hk/eng/publications/transport/publications/Environmental_Report_2024_eng.pdf",
+    "pages": 16,
+    "extract": "hongkong-assets/documents/en-39.txt"
+  }
+]
