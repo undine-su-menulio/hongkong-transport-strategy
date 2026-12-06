@@ -4,6 +4,7 @@ from html import escape
 from pathlib import Path
 import json
 import math
+from svg_font import comfortaa_svg, comfortaa_width
 
 ROOT = Path(__file__).resolve().parent
 features = json.loads((ROOT / 'ferry-routes.json').read_text(encoding='utf-8-sig'))['features']
@@ -21,7 +22,7 @@ parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" vie
          '<rect width="1400" height="1000" fill="#f6faf9"/>',
          '<defs><clipPath id="map-area"><rect x="65" y="115" width="1275" height="715"/></clipPath></defs>',
          '<rect x="65" y="115" width="1275" height="715" fill="#dceff6"/>',
-         '<g font-family="Arial, sans-serif" fill="#123f43">',
+         '<g font-family="Comfortaa, sans-serif" fill="#123f43">',
          '<text x="55" y="48" font-size="30" font-weight="bold">Гонконг: местные водные сообщения</text>',
          '<text x="55" y="83" font-size="18">Авторская географическая схема по точкам остановок TD · данные загружены 06.12.2026</text>']
 land = json.loads((ROOT / 'ferry-land.geojson').read_text(encoding='utf-8'))
@@ -72,7 +73,7 @@ labels = [
 for label, lon, lat, dx, dy in labels:
     target = min(points, key=lambda p: math.hypot(p[0]-lon,p[1]-lat))
     x, y = xy(target)
-    parts.append(f'<path d="M{x:.1f},{y:.1f} l{dx},{dy}" stroke="#7b9394" stroke-width="1"/><rect x="{x+dx-3:.1f}" y="{y+dy-15:.1f}" width="{len(label)*8.2+6:.1f}" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="{x+dx:.1f}" y="{y+dy:.1f}" font-size="15" font-weight="bold" fill="#123f43">{label}</text>')
+    parts.append(f'<path d="M{x:.1f},{y:.1f} l{dx},{dy}" stroke="#7b9394" stroke-width="1"/><rect x="{x+dx-3:.1f}" y="{y+dy-15:.1f}" width="{comfortaa_width(label, 15, bold=True)+10:.1f}" height="20" rx="3" fill="#f6faf9" fill-opacity=".9"/><text x="{x+dx:.1f}" y="{y+dy:.1f}" font-size="15" font-weight="bold" fill="#123f43">{label}</text>')
 parts += ['<rect x="55" y="882" width="20" height="14" fill="#dce7ce" stroke="#85987c"/><text x="83" y="895" font-size="17">Суша</text>',
           '<rect x="165" y="882" width="20" height="14" fill="#dceff6"/><text x="193" y="895" font-size="17">Море</text>',
           '<circle cx="297" cy="889" r="4" fill="white" stroke="#125a64"/><text x="310" y="895" font-size="17">Причал</text>',
@@ -80,5 +81,5 @@ parts += ['<rect x="55" y="882" width="20" height="14" fill="#dce7ce" stroke="#8
           '<text x="55" y="932" font-size="18" font-weight="bold">Отрезок может пересекать сушу: он показывает связь, а не судоходный проход.</text>',
           '<text x="55" y="963" font-size="16">Данные: TD / DATA.GOV.HK. Берега: Natural Earth 1:10m, public domain; упрощены. Не для навигации.</text>',
           '</g></svg>']
-(ROOT / 'network-ferries.svg').write_text('\n'.join(parts).replace(' —', '\u00a0—'), encoding='utf-8')
+(ROOT / 'network-ferries.svg').write_text(comfortaa_svg('\n'.join(parts).replace(' —', '\u00a0—')), encoding='utf-8')
 print('Saved network-ferries.svg:', len(seen), 'distinct stop-to-stop segments')
